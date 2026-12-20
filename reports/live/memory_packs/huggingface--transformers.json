@@ -1,0 +1,80 @@
+{
+  "repo_full_name": "huggingface/transformers",
+  "source_url": "https://github.com/huggingface/transformers",
+  "stars": 170059,
+  "forks": 35547,
+  "last_commit_date": "2026-12-20T17:26:57Z",
+  "last_commit_sha": "810061e9e7a4f93ba6278e33b05e996a84d1a4e8",
+  "license_spdx": "Apache-2.0",
+  "license_status": "permissive_approved",
+  "cluster": "llms_nlp",
+  "category": "llm_architectures",
+  "rank": 5,
+  "composite_score": 99.14,
+  "score_breakdown": {
+    "stars": 24.67,
+    "forks": 14.53,
+    "commit_velocity": 19.95,
+    "license_health": 15.0,
+    "maintainer_activity": 14.99,
+    "cluster_weight": 10.0
+  },
+  "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
+  "reasoning_pattern": "transformer encoder/decoder architectures with attention, tokenization and generation strategies",
+  "modality": "text+vision+audio",
+  "source_platform": "github",
+  "discovery_channels": [
+    "most_starred:ai_ml_fundamentals",
+    "recently_active:ai_ml_fundamentals",
+    "most_starred:deep_learning_architectures",
+    "recently_active:deep_learning_architectures",
+    "most_starred:llms_nlp",
+    "recently_active:llms_nlp"
+  ],
+  "agent_paradigm": "none",
+  "tool_use_pattern": "none",
+  "grok_learning_path": {
+    "prerequisites": [
+      "Python fundamentals (functions, classes, virtual environments)",
+      "Basic linear algebra and probability",
+      "Orientation in LLMs & NLP"
+    ],
+    "core_intuition": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.  Core technique: transformer encoder/decoder architectures with attention, tokenization and generation strategies.",
+    "architecture_walkthrough": [
+      "Inspect: README and documentation",
+      "Inspect: core library / model source",
+      "Inspect: examples or notebooks",
+      "Inspect: tests and CI workflows"
+    ],
+    "build_and_wire_guide": [
+      "Step 1 - Set up: clone huggingface/transformers, create a virtual environment and install the documented dependencies.",
+      "Step 2 - Run the smallest example end to end and inspect inputs, intermediate outputs and results.",
+      "Step 3 - Rebuild the core idea in miniature yourself: transformer encoder/decoder architectures with attention, tokenization and generation strategies.",
+      "Step 4 - Change one variable (data, depth, decoding strategy) and measure the effect.",
+      "Step 5 - Explain the result back to Grok in your own words and ask it to challenge your explanation."
+    ],
+    "grok_tutor_prompts": [
+      "Act as my tutor: explain the core idea of huggingface/transformers from zero, using one concrete worked example.",
+      "Walk me through the source of huggingface/transformers and point to the files that implement: transformer encoder/decoder architectures with attention, tokenization and generation strategies.",
+      "Quiz me with five questions on LLMs & NLP as implemented in huggingface/transformers, then grade my answers."
+    ],
+    "common_pitfalls": [
+      "Skipping the README/setup and misreading version-specific APIs",
+      "Confusing benchmark numbers across different datasets or evaluation settings",
+      "Treating generated explanations as evidence without checking the linked source"
+    ],
+    "next_steps": [
+      "Read the license and evidence links for huggingface/transformers",
+      "Compare with the other top-ranked repositories in the same cluster",
+      "Build a small derivative experiment and document what changed"
+    ]
+  },
+  "evidence_links": [
+    "https://github.com/huggingface/transformers",
+    "https://api.github.com/repos/huggingface/transformers",
+    "https://github.com/huggingface/transformers/blob/HEAD/LICENSE"
+  ],
+  "content_sha256": "2829b64b9489bc82721d790dd44d4c253708b17e7d8c77f8f4dff185957da979",
+  "pack_id": "mp-huggingface--transformers-2829b64b9489",
+  "generated_at": "2026-12-20T22:55:09Z"
+}

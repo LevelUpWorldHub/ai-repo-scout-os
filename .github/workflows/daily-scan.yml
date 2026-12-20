@@ -1,0 +1,43 @@
+name: Daily AI Repo Scout Scan
+
+on:
+  schedule:
+    # 14:00 UTC = 06:00 PST. During PDT (UTC-7) this fires at 07:00 Pacific;
+    # GitHub cron is fixed to UTC and cannot follow daylight saving time.
+    - cron: "0 14 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: daily-scan
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    name: Six-cluster discovery scan (dry-run, Inform-only)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install package
+        run: python -m pip install -e .
+      - name: Live discovery scan (dry-run)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          ai-repo-scout --audit-log artifacts/audit.jsonl scan --dry-run --output artifacts --top 20
+      - name: Validate generated memory packs
+        run: ai-repo-scout packs --input artifacts/top.json
+      - name: Upload scan artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ai-repo-scout-daily-${{ github.run_id }}
+          path: artifacts/
+          if-no-files-found: warn
+          retention-days: 30

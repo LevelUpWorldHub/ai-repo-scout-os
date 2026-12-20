@@ -1,0 +1,1962 @@
+{
+  "generated_at": "2026-12-20T22:55:09Z",
+  "generated_at_pt": "2026-12-20T14:55:09-08:00",
+  "dry_run": true,
+  "mode": "inform_only",
+  "discovery": {
+    "mode": "live_github_api",
+    "authenticated": true,
+    "requests_made": 259,
+    "errors": []
+  },
+  "scoring": {
+    "scale": "0-100",
+    "stars": "25 * log10(1+stars)/log10(200001), capped",
+    "forks": "15 * log10(1+forks)/log10(50001), capped",
+    "commit_velocity": "20 * (0.6*log10(1+commits_30d)/log10(501) + 0.4*log10(1+commits_90d)/log10(1501)); push-recency fallback",
+    "license_health": "15 permissive; 6 copyleft review; 3 unknown/blocked",
+    "maintainer_activity": "15 * max(0, 1 - days_since_last_commit/365); 0 if archived",
+    "cluster_weight": "10 for every cluster (six equal-weight clusters)",
+    "selection": "equal quota per cluster, shortfall filled by best remaining"
+  },
+  "cluster_counts": {
+    "ai_ml_fundamentals": 4,
+    "deep_learning_architectures": 4,
+    "reasoning_deep_thought": 3,
+    "llms_nlp": 3,
+    "computer_vision": 3,
+    "ai_agents_automation": 3
+  },
+  "platform_cross_reference": {},
+  "entries": [
+    {
+      "source_url": "https://github.com/openclaw/openclaw",
+      "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
+      "stars": 396531,
+      "forks": 83253,
+      "pushed_at": "2026-12-20T22:52:57Z",
+      "last_commit_date": "2026-12-20T22:47:48Z",
+      "last_commit_sha": "d1f06a1f9c9f2253441f5f6fbdac58634faf031e",
+      "license_spdx": "MIT",
+      "topics": [
+        "ai",
+        "assistant",
+        "crustacean",
+        "molty",
+        "openclaw",
+        "own-your-data",
+        "personal"
+      ],
+      "language": "TypeScript",
+      "archived": false,
+      "commits_30d": 16032,
+      "commits_90d": 48642,
+      "source_platform": "github",
+      "discovery_channels": [
+        "curated_list:kyrolabs/awesome-agents"
+      ],
+      "cluster_hints": [
+        "ai_agents_automation"
+      ],
+      "evidence_links": [
+        "https://github.com/openclaw/openclaw",
+        "https://api.github.com/repos/openclaw/openclaw",
+        "https://github.com/kyrolabs/awesome-agents"
+      ],
+      "rank": 1,
+      "cluster": "ai_agents_automation",
+      "category": "ai_agents_automation",
+      "composite_score": 100.0,
+      "score_breakdown": {
+        "stars": 25.0,
+        "forks": 15.0,
+        "commit_velocity": 20.0,
+        "license_health": 15.0,
+        "maintainer_activity": 15.0,
+        "cluster_weight": 10.0
+      },
+      "license_status": "permissive_approved",
+      "repo_full_name": "openclaw/openclaw",
+      "reasoning_pattern": "agentic loop: observe, reason, call tools or emit actions, and iterate on feedback until the goal is met",
+      "modality": "text",
+      "agent_paradigm": "single-agent-loop",
+      "tool_use_pattern": "ReAct",
+      "grok_learning_path": {
+        "prerequisites": [
+          "Python fundamentals (functions, classes, virtual environments)",
+          "Python functions and JSON/HTTP APIs",
+          "Orientation in AI Agents & Automation Frameworks"
+        ],
+        "core_intuition": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞  Core technique: agentic loop: observe, reason, call tools or emit actions, and iterate on feedback until the goal is met.",
+        "architecture_walkthrough": [
+          "Inspect: README and documentation",
+          "Inspect: core library / model source",
+          "Inspect: examples or notebooks",
+          "Inspect: tests and CI workflows"
+        ],
+        "build_and_wire_guide": [
+          "Step 1 - Define the goal and tools: list the tools the single-agent-loop needs and give each a typed schema.",
+          "Step 2 - Implement the loop: observe state, ask the model for the next step, execute it via ReAct, append the result.",
+          "Step 3 - Add guardrails: step/time limits, allowlisted tools, dry-run mode and human approval for side effects.",
+          "Step 4 - Wire memory and logging: persist the trajectory (inputs, tool calls, outputs) for replay and evaluation.",
+          "Step 5 - Evaluate: run a fixed task suite, measure success rate, steps and cost, and iterate on prompts and tools."
+        ],
+        "grok_tutor_prompts": [
+          "Act as my tutor: explain the core idea of openclaw/openclaw from zero, using one concrete worked example.",
+          "Walk me through the source of openclaw/openclaw and point to the files that implement: agentic loop: observe, reason, call tools or emit actions, and iterate on feedback until the goal is met.",
+          "Quiz me with five questions on AI Agents & Automation Frameworks as implemented in openclaw/openclaw, then grade my answers."
+        ],
+        "common_pitfalls": [
+          "Skipping the README/setup and misreading version-specific APIs",
+          "Confusing benchmark numbers across different datasets or evaluation settings",
+          "Treating generated explanations as evidence without checking the linked source"
+        ],
+        "next_steps": [
+          "Read the license and evidence links for openclaw/openclaw",
+          "Compare with the other top-ranked repositories in the same cluster",
+          "Build a small derivative experiment and document what changed"
+        ]
+      },
+      "memory_pack_id": "mp-openclaw--openclaw-7067b639ed14"
+    },
+    {
+      "source_url": "https://github.com/tensorflow/tensorflow",
+      "description": "An Open Source Machine Learning Framework for Everyone",
+      "stars": 200278,
+      "forks": 76827,
+      "pushed_at": "2026-12-20T21:41:49Z",
+      "last_commit_date": "2026-12-20T21:41:25Z",
+      "last_commit_sha": "ff1875899d8c648068b9cf1439d14ec9efca609f",
+      "license_spdx": "Apache-2.0",
+      "topics": [
+        "deep-learning",
+        "deep-neural-networks",
+        "distributed",
+        "machine-learning",
+        "ml",
+        "neural-network",
+        "python",
+        "tensorflow"
+      ],
+      "language": "C++",
+      "archived": false,
+      "commits_30d": 1635,
+      "commits_90d": 6266,
+      "source_platform": "github",
+      "discovery_channels": [
+        "most_starred:ai_ml_fundamentals",
+        "recently_active:ai_ml_fundamentals",
+        "most_starred:deep_learning_architectures",
+        "recently_active:deep_learning_architectures"
+      ],
+      "cluster_hints": [
+        "ai_ml_fundamentals",
+        "deep_learning_architectures"
+      ],
+      "evidence_links": [
+        "https://github.com/tensorflow/tensorflow",
+        "https://api.github.com/repos/tensorflow/tensorflow"
+      ],
+      "rank": 2,
+      "cluster": "deep_learning_architectures",
+      "category": "deep_learning_frameworks",
+      "composite_score": 100.0,
+      "score_breakdown": {
+        "stars": 25.0,
+        "forks": 15.0,
+        "commit_velocity": 20.0,
+        "license_health": 15.0,
+        "maintainer_activity": 15.0,
+        "cluster_weight": 10.0
+      },
+      "license_status": "permissive_approved",
+      "repo_full_name": "tensorflow/tensorflow",
+      "reasoning_pattern": "computational-graph and eager tensor execution with automatic differentiation",
+      "modality": "general",
+      "agent_paradigm": "none",
+      "tool_use_pattern": "none",
+      "grok_learning_path": {
+        "prerequisites": [
+          "Python fundamentals (functions, classes, virtual environments)",
+          "Basic linear algebra and probability",
+          "Orientation in Deep Learning Architectures"
+        ],
+        "core_intuition": "An Open Source Machine Learning Framework for Everyone Core technique: computational-graph and eager tensor execution with automatic differentiation.",
+        "architecture_walkthrough": [
+          "Inspect: README and documentation",
+          "Inspect: core library / model source",
+          "Inspect: examples or notebooks",
+          "Inspect: tests and CI workflows"
+        ],
+        "build_and_wire_guide": [
+          "Step 1 - Set up: clone tensorflow/tensorflow, create a virtual environment and install the documented dependencies.",
+          "Step 2 - Run the smallest example end to end and inspect inputs, intermediate outputs and results.",
+          "Step 3 - Rebuild the core idea in miniature yourself: computational-graph and eager tensor execution with automatic differentiation.",
+          "Step 4 - Change one variable (data, depth, decoding strategy) and measure the effect.",
+          "Step 5 - Explain the result back to Grok in your own words and ask it to challenge your explanation."
+        ],
+        "grok_tutor_prompts": [
+          "Act as my tutor: explain the core idea of tensorflow/tensorflow from zero, using one concrete worked example.",
+          "Walk me through the source of tensorflow/tensorflow and point to the files that implement: computational-graph and eager tensor execution with automatic differentiation.",
+          "Quiz me with five questions on Deep Learning Architectures as implemented in tensorflow/tensorflow, then grade my answers."
+        ],
+        "common_pitfalls": [
+          "Skipping the README/setup and misreading version-specific APIs",
+          "Confusing benchmark numbers across different datasets or evaluation settings",
+          "Treating generated explanations as evidence without checking the linked source"
+        ],
+        "next_steps": [
+          "Read the license and evidence links for tensorflow/tensorflow",
+          "Compare with the other top-ranked repositories in the same cluster",
+          "Build a small derivative experiment and document what changed"
+        ]
+      },
+      "memory_pack_id": "mp-tensorflow--tensorflow-e0b089f909e3"
+    },
+    {
+      "source_url": "https://github.com/ultraworkers/claw-code",
+      "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
+      "stars": 194256,
+      "forks": 106546,
+      "pushed_at": "2026-12-20T22:38:11Z",
+      "last_commit_date": "2026-12-20T22:38:11Z",
+      "last_commit_sha": null,
+      "license_spdx": "MIT",
+      "topics": [],
+      "language": "Rust",
+      "archived": false,
+      "commits_30d": null,
+      "commits_90d": null,
+      "source_platform": "github",
+      "discovery_channels": [
+        "most_starred:ai_agents_automation",
+        "recently_active:ai_agents_automation"
+      ],
+      "cluster_hints": [
+        "ai_agents_automation"
+      ],
+      "evidence_links": [
+        "https://github.com/ultraworkers/claw-code",
+        "https://api.github.com/repos/ultraworkers/claw-code"
+      ],
+      "rank": 3,
+      "cluster": "ai_agents_automation",
+      "category": "ai_agents_automation",
+      "composite_score": 99.94,
+      "score_breakdown": {
+        "stars": 24.94,
+        "forks": 15.0,
+        "commit_velocity": 20.0,
+        "license_health": 15.0,
+        "maintainer_activity": 15.0,
+        "cluster_weight": 10.0
+      },
+      "license_status": "permissive_approved",
+      "repo_full_name": "ultraworkers/claw-code",
+      "reasoning_pattern": "agentic loop: observe, reason, call tools or emit actions, and iterate on feedback until the goal is met",
+      "modality": "text",
+      "agent_paradigm": "single-agent-loop",
+      "tool_use_pattern": "ReAct",
+      "grok_learning_path": {
+        "prerequisites": [
+          "Python fundamentals (functions, classes, virtual environments)",
+          "Python functions and JSON/HTTP APIs",
+          "Orientation in AI Agents & Automation Frameworks"
+        ],
+        "core_intuition": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention. Core technique: agentic loop: observe, reason, call tools or emit actions, and iterate on feedback until the goal is met.",
+        "architecture_walkthrough": [
+          "Inspect: README and documentation",
+          "Inspect: core library / model source",
+          "Inspect: examples or notebooks",
+          "Inspect: tests and CI workflows"
+        ],
+        "build_and_wire_guide": [
+          "Step 1 - Define the goal and tools: list the tools the single-agent-loop needs and give each a typed schema.",
+          "Step 2 - Implement the loop: observe state, ask the model for the next step, execute it via ReAct, append the result.",
+          "Step 3 - Add guardrails: step/time limits, allowlisted tools, dry-run mode and human approval for side effects.",
+          "Step 4 - Wire memory and logging: persist the trajectory (inputs, tool calls, outputs) for replay and evaluation.",
+          "Step 5 - Evaluate: run a fixed task suite, measure success rate, steps and cost, and iterate on prompts and tools."
+        ],
+        "grok_tutor_prompts": [
+          "Act as my tutor: explain the core idea of ultraworkers/claw-code from zero, using one concrete worked example.",
+          "Walk me through the source of ultraworkers/claw-code and point to the files that implement: agentic loop: observe, reason, call tools or emit actions, and iterate on feedback until the goal is met.",
+          "Quiz me with five questions on AI Agents & Automation Frameworks as implemented in ultraworkers/claw-code, then grade my answers."
+        ],
+        "common_pitfalls": [
+          "Skipping the README/setup and misreading version-specific APIs",
+          "Confusing benchmark numbers across different datasets or evaluation settings",
+          "Treating generated explanations as evidence without checking the linked source"
+        ],
+        "next_steps": [
+          "Read the license and evidence links for ultraworkers/claw-code",
+          "Compare with the other top-ranked repositories in the same cluster",
+          "Build a small derivative experiment and document what changed"
+        ]
+      },
+      "memory_pack_id": "mp-ultraworkers--claw-code-2b3ad1bc855a"
+    },
+    {
+      "source_url": "https://github.com/affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "stars": 325743,
+      "forks": 47613,
+      "pushed_at": "2026-12-20T15:03:28Z",
+      "last_commit_date": "2026-12-20T15:03:28Z",
+      "last_commit_sha": null,
+      "license_spdx": "MIT",
+      "topics": [
+        "ai-agents",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "developer-tools",
+        "llm",
+        "mcp",
+        "productivity"
+      ],
+      "language": "JavaScript",
+      "archived": false,
+      "commits_30d": null,
+      "commits_90d": null,
+      "source_platform": "github",
+      "discovery_channels": [
+        "most_starred:llms_nlp",
+        "recently_active:llms_nlp",
+        "most_starred:ai_agents_automation",
+        "recently_active:ai_agents_automation"
+      ],
+      "cluster_hints": [
+        "llms_nlp",
+        "ai_agents_automation"
+      ],
+      "evidence_links": [
+        "https://github.com/affaan-m/ECC",
+        "https://api.github.com/repos/affaan-m/ECC"
+      ],
+      "rank": 4,
+      "cluster": "ai_agents_automation",
+      "category": "ai_agents_automation",
+      "composite_score": 99.9,
+      "score_breakdown": {
+        "stars": 25.0,
+        "forks": 14.93,
+        "commit_velocity": 19.98,
+        "license_health": 15.0,
+        "maintainer_activity": 14.99,
+        "cluster_weight": 10.0
+      },
+      "license_status": "permissive_approved",
+      "repo_full_name": "affaan-m/ECC",
+      "reasoning_pattern": "agentic loop: observe, reason, call tools or emit actions, and iterate on feedback until the goal is met",
+      "modality": "text",
+      "agent_paradigm": "single-agent-loop",
+      "tool_use_pattern": "ReAct",
+      "grok_learning_path": {
+        "prerequisites": [
+          "Python fundamentals (functions, classes, virtual environments)",
+          "Python functions and JSON/HTTP APIs",
+          "Orientation in AI Agents & Automation Frameworks"
+        ],
+        "core_intuition": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. Core technique: agentic loop: observe, reason, call tools or emit actions, and iterate on feedback until the goal is met.",
+        "architecture_walkthrough": [
+          "Inspect: README and documentation",
+          "Inspect: core library / model source",
+          "Inspect: examples or notebooks",
+          "Inspect: tests and CI workflows"
+        ],
+        "build_and_wire_guide": [
+          "Step 1 - Define the goal and tools: list the tools the single-agent-loop needs and give each a typed schema.",
+          "Step 2 - Implement the loop: observe state, ask the model for the next step, execute it via ReAct, append the result.",
+          "Step 3 - Add guardrails: step/time limits, allowlisted tools, dry-run mode and human approval for side effects.",
+          "Step 4 - Wire memory and logging: persist the trajectory (inputs, tool calls, outputs) for replay and evaluation.",
+          "Step 5 - Evaluate: run a fixed task suite, measure success rate, steps and cost, and iterate on prompts and tools."
+        ],
+        "grok_tutor_prompts": [
+          "Act as my tutor: explain the core idea of affaan-m/ECC from zero, using one concrete worked example.",
+          "Walk me through the source of affaan-m/ECC and point to the files that implement: agentic loop: observe, reason, call tools or emit actions, and iterate on feedback until the goal is met.",
+          "Quiz me with five questions on AI Agents & Automation Frameworks as implemented in affaan-m/ECC, then grade my answers."
+        ],
+        "common_pitfalls": [
+          "Skipping the README/setup and misreading version-specific APIs",
+          "Confusing benchmark numbers across different datasets or evaluation settings",
+          "Treating generated explanations as evidence without checking the linked source"
+        ],
+        "next_steps": [
+          "Read the license and evidence links for affaan-m/ECC",
+          "Compare with the other top-ranked repositories in the same cluster",
+          "Build a small derivative experiment and document what changed"
+        ]
+      },
+      "memory_pack_id": "mp-affaan-m--ecc-a2c743c022f6"
+    },
+    {
+      "source_url": "https://github.com/huggingface/transformers",
+      "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
+      "stars": 170059,
+      "forks": 35547,
+      "pushed_at": "2026-12-20T17:26:59Z",
+      "last_commit_date": "2026-12-20T17:26:57Z",
+      "last_commit_sha": "810061e9e7a4f93ba6278e33b05e996a84d1a4e8",
+      "license_spdx": "Apache-2.0",
+      "topics": [
+        "audio",
+        "deep-learning",
+        "deepseek",
+        "gemma",
+        "glm",
+        "hacktoberfest",
+        "llm",
+        "machine-learning",
+        "model-hub",
+        "natural-language-processing",
+        "nlp",
+        "pretrained-models",
+        "python",
+        "pytorch",
+        "pytorch-transformers",
+        "qwen",
+        "speech-recognition",
+        "transformer",
+        "vlm"
+      ],
+      "language": "Python",
+      "archived": false,
+      "commits_30d": 520,
+      "commits_90d": 1427,
+      "source_platform": "github",
+      "discovery_channels": [
+        "most_starred:ai_ml_fundamentals",
+        "recently_active:ai_ml_fundamentals",
+        "most_starred:deep_learning_architectures",
+        "recently_active:deep_learning_architectures",
+        "most_starred:llms_nlp",
+        "recently_active:llms_nlp"
+      ],
+      "cluster_hints": [
+        "ai_ml_fundamentals",
+        "deep_learning_architectures",
+        "llms_nlp"
+      ],
+      "evidence_links": [
+        "https://github.com/huggingface/transformers",
+        "https://api.github.com/repos/huggingface/transformers"
+      ],
+      "rank": 5,
+      "cluster": "llms_nlp",
+      "category": "llm_architectures",
+      "composite_score": 99.14,
+      "score_breakdown": {
+        "stars": 24.67,
+        "forks": 14.53,
+        "commit_velocity": 19.95,
+        "license_health": 15.0,
+        "maintainer_activity": 14.99,
+        "cluster_weight": 10.0
+      },
+      "license_status": "permissive_approved",
+      "repo_full_name": "huggingface/transformers",
+      "reasoning_pattern": "transformer encoder/decoder architectures with attention, tokenization and generation strategies",
+      "modality": "text+vision+audio",
+      "agent_paradigm": "none",
+      "tool_use_pattern": "none",
+      "grok_learning_path": {
+        "prerequisites": [
+          "Python fundamentals (functions, classes, virtual environments)",
+          "Basic linear algebra and probability",
+          "Orientation in LLMs & NLP"
+        ],
+        "core_intuition": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.  Core technique: transformer encoder/decoder architectures with attention, tokenization and generation strategies.",
+        "architecture_walkthrough": [
+          "Inspect: README and documentation",
+          "Inspect: core library / model source",
+          "Inspect: examples or notebooks",
+          "Inspect: tests and CI workflows"
+        ],
+        "build_and_wire_guide": [
+          "Step 1 - Set up: clone huggingface/transformers, create a virtual environment and install the documented dependencies.",
+          "Step 2 - Run the smallest example end to end and inspect inputs, intermediate outputs and results.",
+          "Step 3 - Rebuild the core idea in miniature yourself: transformer encoder/decoder architectures with attention, tokenization and generation strategies.",
+          "Step 4 - Change one variable (data, depth, decoding strategy) and measure the effect.",
+          "Step 5 - Explain the result back to Grok in your own words and ask it to challenge your explanation."
+        ],
+        "grok_tutor_prompts": [
+          "Act as my tutor: explain the core idea of huggingface/transformers from zero, using one concrete worked example.",
+          "Walk me through the source of huggingface/transformers and point to the files that implement: transformer encoder/decoder architectures with attention, tokenization and generation strategies.",
+          "Quiz me with five questions on LLMs & NLP as implemented in huggingface/transformers, then grade my answers."
+        ],
+        "common_pitfalls": [
+          "Skipping the README/setup and misreading version-specific APIs",
+          "Confusing benchmark numbers across different datasets or evaluation settings",
+          "Treating generated explanations as evidence without checking the linked source"
+        ],
+        "next_steps": [
+          "Read the license and evidence links for huggingface/transformers",
+          "Compare with the other top-ranked repositories in the same cluster",
+          "Build a small derivative experiment and document what changed"
+        ]
+      },
+      "memory_pack_id": "mp-huggingface--transformers-2829b64b9489"
+    },
+    {
+      "source_url": "https://github.com/opencv/opencv",
+      "description": "Open Source Computer Vision Library",
+      "stars": 92116,
+      "forks": 57183,
+      "pushed_at": "2026-12-20T14:20:35Z",
+      "last_commit_date": "2026-12-20T14:20:35Z",
+      "last_commit_sha": "d3c691a2abe128d05a0f772501002c83ae0fffec",
+      "license_spdx": "Apache-2.0",
+      "topics": [
+        "c-plus-plus",
+        "computer-vision",
+        "deep-learning",
+        "image-processing",
+        "opencv"
+      ],
+      "language": "C++",
+      "archived": false,
+      "commits_30d": 457,
+      "commits_90d": 1154,
+      "source_platform": "github",
+      "discovery_channels": [
+        "most_starred:deep_learning_architectures",
+        "recently_active:deep_learning_architectures",
+        "most_starred:computer_vision",
+        "recently_active:computer_vision"
+      ],
+      "cluster_hints": [
+        "deep_learning_architectures",
+        "computer_vision"
+      ],
+      "evidence_links": [
+        "https://github.com/opencv/opencv",
+        "https://api.github.com/repos/opencv/opencv"
+      ],
+      "rank": 6,
+      "cluster": "computer_vision",
+      "category": "computer_vision",
+      "composite_score": 97.94,
+      "score_breakdown": {
+        "stars": 23.41,
+        "forks": 15.0,
+        "commit_velocity": 19.54,
+        "license_health": 15.0,
+        "maintainer_activity": 14.99,
+        "cluster_weight": 10.0
+      },
+      "license_status": "permissive_approved",
+      "repo_full_name": "opencv/opencv",
+      "reasoning_pattern": "visual representation learning: convolutional or transformer encoders mapping pixels to features",
+      "modality": "vision",
+      "agent_paradigm": "none",
+      "tool_use_pattern": "none",
+      "grok_learning_path": {
+        "prerequisites": [
+          "Python fundamentals (functions, classes, virtual environments)",
+          "Basic linear algebra and probability",
+          "Orientation in Computer Vision"
+        ],
+        "core_intuition": "Open Source Computer Vision Library Core technique: visual representation learning: convolutional or transformer encoders mapping pixels to features.",
+        "architecture_walkthrough": [
+          "Inspect: README and documentation",
+          "Inspect: core library / model source",
+          "Inspect: examples or notebooks",
+          "Inspect: tests and CI workflows"
+        ],
+        "build_and_wire_guide": [
+          "Step 1 - Set up: clone opencv/opencv, create a virtual environment and install the documented dependencies.",
+          "Step 2 - Run the smallest example end to end and inspect inputs, intermediate outputs and results.",
+          "Step 3 - Rebuild the core idea in miniature yourself: visual representation learning: convolutional or transformer encoders mapping pixels to features.",
+          "Step 4 - Change one variable (data, depth, decoding strategy) and measure the effect.",
+          "Step 5 - Explain the result back to Grok in your own words and ask it to challenge your explanation."
+        ],
+        "grok_tutor_prompts": [
+          "Act as my tutor: explain the core idea of opencv/opencv from zero, using one concrete worked example.",
+          "Walk me through the source of opencv/opencv and point to the files that implement: visual representation learning: convolutional or transformer encoders mapping pixels to features.",
+          "Quiz me with five questions on Computer Vision as implemented in opencv/opencv, then grade my answers."
+        ],
+        "common_pitfalls": [
+          "Skipping the README/setup and misreading version-specific APIs",
+          "Confusing benchmark numbers across different datasets or evaluation settings",
+          "Treating generated explanations as evidence without checking the linked source"
+        ],
+        "next_steps": [
+          "Read the license and evidence links for opencv/opencv",
+          "Compare with the other top-ranked repositories in the same cluster",
+          "Build a small derivative experiment and document what changed"
+        ]
+      },
+      "memory_pack_id": "mp-opencv--opencv-2477ebacde14"
+    },
+    {
+      "source_url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+      "stars": 83754,
+      "forks": 15132,
+      "pushed_at": "2026-12-19T14:07:05Z",
+      "last_commit_date": "2026-12-19T14:07:05Z",
+      "last_commit_sha": null,
+      "license_spdx": "MIT",
+      "topics": [
+        "agents",
+        "ai",
+        "ai-agents",
+        "ai-engineering",
+        "computer-vision",
+        "course",
+        "deep-learning",
+        "dsh",
+        "from-scratch",
+        "generative-ai",
+        "llm",
+        "machine-learning",
+        "mcp",
+        "python",
+        "rea",
+        "reinforcement-learning",
+        "rust",
+        "transformers",
+        "tutorial",
+        "typescript"
+      ],
+      "language": "Python",
+      "archived": false,
+      "commits_30d": null,
+      "commits_90d": null,
+      "source_platform": "github",
+      "discovery_channels": [
+        "most_starred:ai_ml_fundamentals",
+        "recently_active:ai_ml_fundamentals",
+        "most_starred:deep_learning_architectures",
+        "recently_active:deep_learning_architectures",
+        "most_starred:computer_vision",
+        "recently_active:computer_vision"
+      ],
+      "cluster_hints": [
+        "ai_ml_fundamentals",
+        "deep_learning_architectures",
+        "computer_vision"
+      ],
+      "evidence_links": [
+        "https://github.com/rohitg00/ai-engineering-from-scratch",
+        "https://api.github.com/repos/rohitg00/ai-engineering-from-scratch"
+      ],
+      "rank": 7,
+      "cluster": "ai_ml_fundamentals",
+      "category": "general_ai_research",
+      "composite_score": 96.43,
+      "score_breakdown": {
+        "stars": 23.22,
+        "forks": 13.34,
+        "commit_velocity": 19.93,
+        "license_health": 15.0,
+        "maintainer_activity": 14.94,
+        "cluster_weight": 10.0
+      },
+      "license_status": "permissive_approved",
+      "repo_full_name": "rohitg00/ai-engineering-from-scratch",
+      "reasoning_pattern": "foundational machine-learning workflow: data preparation, model fitting, evaluation and generalization",
+      "modality": "tabular",
+      "agent_paradigm": "none",
+      "tool_use_pattern": "none",
+      "grok_learning_path": {
+        "prerequisites": [
+          "Python fundamentals (functions, classes, virtual environments)",
+          "Basic linear algebra and probability",
+          "Orientation in AI & ML Fundamentals / General AI Research"
+        ],
+        "core_intuition": "Learn AI Engineering! Learn it. Build it. Ship it for others. Core technique: foundational machine-learning workflow: data preparation, model fitting, evaluation and generalization.",
+        "architecture_walkthrough": [
+          "Inspect: README and documentation",
+          "Inspect: core library / model source",
+          "Inspect: examples or notebooks",
+          "Inspect: tests and CI workflows"
+        ],
+        "build_and_wire_guide": [
+          "Step 1 - Set up: clone rohitg00/ai-engineering-from-scratch, create a virtual environment and install the documented dependencies.",
+          "Step 2 - Run the smallest example end to end and inspect inputs, intermediate outputs and results.",
+          "Step 3 - Rebuild the core idea in miniature yourself: foundational machine-learning workflow: data preparation, model fitting, evaluation and generalization.",
+          "Step 4 - Change one variable (data, depth, decoding strategy) and measure the effect.",
+          "Step 5 - Explain the result back to Grok in your own words and ask it to challenge your explanation."
+        ],
+        "grok_tutor_prompts": [
+          "Act as my tutor: explain the core idea of rohitg00/ai-engineering-from-scratch from zero, using one concrete worked example.",
+          "Walk me through the source of rohitg00/ai-engineering-from-scratch and point to the files that implement: foundational machine-learning workflow: data preparation, model fitting, evaluation and generalization.",
+          "Quiz me with five questions on AI & ML Fundamentals / General AI Research as implemented in rohitg00/ai-engineering-from-scratch, then grade my answers."
+        ],
+        "common_pitfalls": [
+          "Skipping the README/setup and misreading version-specific APIs",
+          "Confusing benchmark numbers across different datasets or evaluation settings",
+          "Treating generated explanations as evidence without checking the linked source"
+        ],
+        "next_steps": [
+          "Read the license and evidence links for rohitg00/ai-engineering-from-scratch",
+          "Compare with the other top-ranked repositories in the same cluster",
+          "Build a small derivative experiment and document what changed"
+        ]
+      },
+      "memory_pack_id": "mp-rohitg00--ai-engineering-from-scratch-a018f6e011b8"
+    },
+    {
+      "source_url": "https://github.com/microsoft/AI-For-Beginners",
+      "description": "12 Weeks, 24 Lessons, AI for All!",
+      "stars": 72089,
+      "forks": 14134,
+      "pushed_at": "2026-12-20T21:10:59Z",
+      "last_commit_date": "2026-12-20T21:10:59Z",
+      "last_commit_sha": null,
+      "license_spdx": "MIT",
+      "topics": [
+        "ai",
+        "artificial-intelligence",
+        "cnn",
+        "computer-vision",
+        "deep-learning",
+        "gan",
+        "machine-learning",
+        "microsoft-for-beginners",
+        "nlp",
+        "rnn"
+      ],
+      "language": "Jupyter Notebook",
+      "archived": false,
+      "commits_30d": null,
+      "commits_90d": null,
+      "source_platform": "github",
+      "discovery_channels": [
+        "most_starred:ai_ml_fundamentals",
+        "recently_active:ai_ml_fundamentals",
+        "most_starred:deep_learning_architectures",
+        "recently_active:deep_learning_architectures",
+        "most_starred:llms_nlp",
+        "recently_active:llms_nlp",
+        "most_starred:computer_vision",
+        "recently_active:computer_vision"
+      ],
+      "cluster_hints": [
+        "ai_ml_fundamentals",
+        "deep_learning_architectures",
+        "llms_nlp",
+        "computer_vision"
+      ],
+      "evidence_links": [
+        "https://github.com/microsoft/AI-For-Beginners",
+        "https://api.github.com/repos/microsoft/AI-For-Beginners"
+      ],
+      "rank": 8,
+      "cluster": "deep_learning_architectures",
+      "category": "deep_learning_frameworks",
+      "composite_score": 96.16,
+      "score_breakdown": {
+        "stars": 22.91,
+        "forks": 13.25,
+        "commit_velocity": 20.0,
+        "license_health": 15.0,
+        "maintainer_activity": 15.0,
+        "cluster_weight": 10.0
+      },
+      "license_status": "permissive_approved",
+      "repo_full_name": "microsoft/AI-For-Beginners",
+      "reasoning_pattern": "layered neural-network architectures trained by backpropagation through differentiable computation graphs",
+      "modality": "general",
+      "agent_paradigm": "none",
+      "tool_use_pattern": "none",
+      "grok_learning_path": {
+        "prerequisites": [
+          "Python fundamentals (functions, classes, virtual environments)",
+          "Basic linear algebra and probability",
+          "Orientation in Deep Learning Architectures"
+        ],
+        "core_intuition": "12 Weeks, 24 Lessons, AI for All! Core technique: layered neural-network architectures trained by backpropagation through differentiable computation graphs.",
+        "architecture_walkthrough": [
+          "Inspect: README and documentation",
+          "Inspect: core library / model source",
+          "Inspect: examples or notebooks",
+          "Inspect: tests and CI workflows"
+        ],
+        "build_and_wire_guide": [
+          "Step 1 - Set up: clone microsoft/AI-For-Beginners, create a virtual environment and install the documented dependencies.",
+          "Step 2 - Run the smallest example end to end and inspect inputs, intermediate outputs and results.",
+          "Step 3 - Rebuild the core idea in miniature yourself: layered neural-network architectures trained by backpropagation through differentiable computation graphs.",
+          "Step 4 - Change one variable (data, depth, decoding strategy) and measure the effect.",
+          "Step 5 - Explain the result back to Grok in your own words and ask it to challenge your explanation."
+        ],
+        "grok_tutor_prompts": [
+          "Act as my tutor: explain the core idea of microsoft/AI-For-Beginners from zero, using one concrete worked example.",
+          "Walk me through the source of microsoft/AI-For-Beginners and point to the files that implement: layered neural-network architectures trained by backpropagation through differentiable computation graphs.",
+          "Quiz me with five questions on Deep Learning Architectures as implemented in microsoft/AI-For-Beginners, then grade my answers."
+        ],
+        "common_pitfalls": [
+          "Skipping the README/setup and misreading version-specific APIs",
+          "Confusing benchmark numbers across different datasets or evaluation settings",
+          "Treating generated explanations as evidence without checking the linked source"
+        ],
+        "next_steps": [
+          "Read the license and evidence links for microsoft/AI-For-Beginners",
+          "Compare with the other top-ranked repositories in the same cluster",
+          "Build a small derivative experiment and document what changed"
+        ]
+      },
+      "memory_pack_id": "mp-microsoft--ai-for-beginners-dee3f097ac66"
+    },
+    {
+      "source_url": "https://github.com/tesseract-ocr/tesseract",
+      "description": "Tesseract Open Source OCR Engine (main repository)",
+      "stars": 78006,
+      "forks": 10964,
+      "pushed_at": "2026-12-19T18:45:04Z",
+      "last_commit_date": "2026-12-19T18:45:04Z",
+      "last_commit_sha": null,
+      "license_spdx": "Apache-2.0",
+      "topics": [
+        "hacktoberfest",
+        "lstm",
+        "machine-learning",
+        "ocr",
+        "ocr-engine",
+        "tesseract",
+        "tesseract-ocr"
+      ],
+      "language": "C++",
+      "archived": false,
+      "commits_30d": null,
+      "commits_90d": null,
+      "source_platform": "github",
+      "discovery_channels": [
+        "most_starred:ai_ml_fundamentals",
+        "recently_active:ai_ml_fundamentals"
+      ],
+      "cluster_hints": [
+        "ai_ml_fundamentals"
+      ],
+      "evidence_links": [
+        "https://github.com/tesseract-ocr/tesseract",
+        "https://api.github.com/repos/tesseract-ocr/tesseract"
+      ],
+      "rank": 9,
+      "cluster": "ai_ml_fundamentals",
+      "category": "general_ai_research",
+      "composite_score": 95.86,
+      "score_breakdown": {
+        "stars": 23.07,
+        "forks": 12.9,
+        "commit_velocity": 19.94,
+        "license_health": 15.0,
+        "maintainer_activity": 14.95,
+        "cluster_weight": 10.0
+      },
+      "license_status": "permissive_approved",
+      "repo_full_name": "tesseract-ocr/tesseract",
+      "reasoning_pattern": "foundational machine-learning workflow: data preparation, model fitting, evaluation and generalization",
+      "modality": "tabular",
+      "agent_paradigm": "none",
+      "tool_use_pattern": "none",
+      "grok_learning_path": {
+        "prerequisites": [
+          "Python fundamentals (functions, classes, virtual environments)",
+          "Basic linear algebra and probability",
+          "Orientation in AI & ML Fundamentals / General AI Research"
+        ],
+        "core_intuition": "Tesseract Open Source OCR Engine (main repository) Core technique: foundational machine-learning workflow: data preparation, model fitting, evaluation and generalization.",
+        "architecture_walkthrough": [
+          "Inspect: README and documentation",
+          "Inspect: core library / model source",
+          "Inspect: examples or notebooks",
+          "Inspect: tests and CI workflows"
+        ],
+        "build_and_wire_guide": [
+          "Step 1 - Set up: clone tesseract-ocr/tesseract, create a virtual environment and install the documented dependencies.",
+          "Step 2 - Run the smallest example end to end and inspect inputs, intermediate outputs and results.",
+          "Step 3 - Rebuild the core idea in miniature yourself: foundational machine-learning workflow: data preparation, model fitting, evaluation and generalization.",
+          "Step 4 - Change one variable (data, depth, decoding strategy) and measure the effect.",
+          "Step 5 - Explain the result back to Grok in your own words and ask it to challenge your explanation."
+        ],
+        "grok_tutor_prompts": [
+          "Act as my tutor: explain the core idea of tesseract-ocr/tesseract from zero, using one concrete worked example.",
+          "Walk me through the source of tesseract-ocr/tesseract and point to the files that implement: foundational machine-learning workflow: data preparation, model fitting, evaluation and generalization.",
+          "Quiz me with five questions on AI & ML Fundamentals / General AI Research as implemented in tesseract-ocr/tesseract, then grade my answers."
+        ],
+        "common_pitfalls": [
+          "Skipping the README/setup and misreading version-specific APIs",
+          "Confusing benchmark numbers across different datasets or evaluation settings",
+          "Treating generated explanations as evidence without checking the linked source"
+        ],
+        "next_steps": [
+          "Read the license and evidence links for tesseract-ocr/tesseract",
+          "Compare with the other top-ranked repositories in the same cluster",
+          "Build a small derivative experiment and document what changed"
+        ]
+      },
+      "memory_pack_id": "mp-tesseract-ocr--tesseract-3136d841c7a9"
+    },
+    {
+      "source_url": "https://github.com/jingyaogong/minimind",
+      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "stars": 77602,
+      "forks": 10086,
+      "pushed_at": "2026-12-17T13:10:40Z",
+      "last_commit_date": "2026-12-17T13:10:40Z",
+      "last_commit_sha": null,
+      "license_spdx": "Apache-2.0",
+      "topics": [
+        "artificial-intelligence",
+        "large-language-model"
+      ],
+      "language": "Python",
+      "archived": false,
+      "commits_30d": null,
+      "commits_90d": null,
+      "source_platform": "github",
+      "discovery_channels": [
+        "most_starred:ai_ml_fundamentals",
+        "recently_active:ai_ml_fundamentals"
+      ],
+      "cluster_hints": [
+        "ai_ml_fundamentals"
+      ],
+      "evidence_links": [
+        "https://github.com/jingyaogong/minimind",
+        "https://api.github.com/repos/jingyaogong/minimind"
+      ],
+      "rank": 10,
+      "cluster": "llms_nlp",
+      "category": "llm_architectures",
+      "composite_score": 95.51,
+      "score_breakdown": {
+        "stars": 23.06,
+        "forks": 12.78,
+        "commit_velocity": 19.81,
+        "license_health": 15.0,
+        "maintainer_activity": 14.86,
+        "cluster_weight": 10.0
+      },
+      "license_status": "permissive_approved",
+      "repo_full_name": "jingyaogong/minimind",
+      "reasoning_pattern": "transformer language modeling with attention, tokenization and autoregressive generation",
+      "modality": "text",
+      "agent_paradigm": "none",
+      "tool_use_pattern": "none",
+      "grok_learning_path": {
+        "prerequisites": [
+          "Python fundamentals (functions, classes, virtual environments)",
+          "Basic linear algebra and probability",
+          "Orientation in LLMs & NLP"
+        ],
+        "core_intuition": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. Core technique: transformer language modeling with attention, tokenization and autoregressive generation.",
+        "architecture_walkthrough": [
+          "Inspect: README and documentation",
+          "Inspect: core library / model source",
+          "Inspect: examples or notebooks",
+          "Inspect: tests and CI workflows"
+        ],
+        "build_and_wire_guide": [
+          "Step 1 - Set up: clone jingyaogong/minimind, create a virtual environment and install the documented dependencies.",
+          "Step 2 - Run the smallest example end to end and inspect inputs, intermediate outputs and results.",
+          "Step 3 - Rebuild the core idea in miniature yourself: transformer language modeling with attention, tokenization and autoregressive generation.",
+          "Step 4 - Change one variable (data, depth, decoding strategy) and measure the effect.",
+          "Step 5 - Explain the result back to Grok in your own words and ask it to challenge your explanation."
+        ],
+        "grok_tutor_prompts": [
+          "Act as my tutor: explain the core idea of jingyaogong/minimind from zero, using one concrete worked example.",
+          "Walk me through the source of jingyaogong/minimind and point to the files that implement: transformer language modeling with attention, tokenization and autoregressive generation.",
+          "Quiz me with five questions on LLMs & NLP as implemented in jingyaogong/minimind, then grade my answers."
+        ],
+        "common_pitfalls": [
+          "Skipping the README/setup and misreading version-specific APIs",
+          "Confusing benchmark numbers across different datasets or evaluation settings",
+          "Treating generated explanations as evidence without checking the linked source"
+        ],
+        "next_steps": [
+          "Read the license and evidence links for jingyaogong/minimind",
+          "Compare with the other top-ranked repositories in the same cluster",
+          "Build a small derivative experiment and document what changed"
+        ]
+      },
+      "memory_pack_id": "mp-jingyaogong--minimind-98510da83a03"
+    },
+    {
+      "source_url": "https://github.com/hiyouga/LlamaFactory",
+      "description": "Unified Efficient Fine-Tuning of 100+ LLMs & VLMs (ACL 2024)",
+      "stars": 76636,
+      "forks": 9469,
+      "pushed_at": "2026-12-18T12:07:41Z",
+      "last_commit_date": "2026-12-18T12:07:41Z",
+      "last_commit_sha": null,
+      "license_spdx": "Apache-2.0",
+      "topics": [
+        "agent",
+        "ai",
+        "deepseek",
+        "fine-tuning",
+        "gemma",
+        "gpt",
+        "instruction-tuning",
+        "large-language-models",
+        "llama",
+        "llama3",
+        "llm",
+        "lora",
+        "moe",
+        "nlp",
+        "peft",
+        "qlora",
+        "quantization",
+        "qwen",
+        "rlhf",
+        "transformers"
+      ],
+      "language": "Python",
+      "archived": false,
+      "commits_30d": null,
+      "commits_90d": null,
+      "source_platform": "github",
+      "discovery_channels": [
+        "most_starred:llms_nlp",
+        "recently_active:llms_nlp"
+      ],
+      "cluster_hints": [
+        "llms_nlp"
+      ],
+      "evidence_links": [
+        "https://github.com/hiyouga/LlamaFactory",
+        "https://api.github.com/repos/hiyouga/LlamaFactory"
+      ],
+      "rank": 11,
+      "cluster": "llms_nlp",
+      "category": "inference_optimizations",
+      "composite_score": 95.5,
+      "score_breakdown": {
+        "stars": 23.04,
+        "forks": 12.69,
+        "commit_velocity": 19.87,
+        "license_health": 15.0,
+        "maintainer_activity": 14.9,
+        "cluster_weight": 10.0
+      },
+      "license_status": "permissive_approved",
+      "repo_full_name": "hiyouga/LlamaFactory",
+      "reasoning_pattern": "transformer language modeling with attention, tokenization and autoregressive generation",
+      "modality": "text",
+      "agent_paradigm": "none",
+      "tool_use_pattern": "none",
+      "grok_learning_path": {
+        "prerequisites": [
+          "Python fundamentals (functions, classes, virtual environments)",
+          "Basic linear algebra and probability",
+          "Orientation in LLMs & NLP"
+        ],
+        "core_intuition": "Unified Efficient Fine-Tuning of 100+ LLMs & VLMs (ACL 2024) Core technique: transformer language modeling with attention, tokenization and autoregressive generation.",
+        "architecture_walkthrough": [
+          "Inspect: README and documentation",
+          "Inspect: core library / model source",
+          "Inspect: examples or notebooks",
+          "Inspect: tests and CI workflows"
+        ],
+        "build_and_wire_guide": [
+          "Step 1 - Set up: clone hiyouga/LlamaFactory, create a virtual environment and install the documented dependencies.",
+          "Step 2 - Run the smallest example end to end and inspect inputs, intermediate outputs and results.",
+          "Step 3 - Rebuild the core idea in miniature yourself: transformer language modeling with attention, tokenization and autoregressive generation.",
+          "Step 4 - Change one variable (data, depth, decoding strategy) and measure the effect.",
+          "Step 5 - Explain the result back to Grok in your own words and ask it to challenge your explanation."
+        ],
+        "grok_tutor_prompts": [
+          "Act as my tutor: explain the core idea of hiyouga/LlamaFactory from zero, using one concrete worked example.",
+          "Walk me through the source of hiyouga/LlamaFactory and point to the files that implement: transformer language modeling with attention, tokenization and autoregressive generation.",
+          "Quiz me with five questions on LLMs & NLP as implemented in hiyouga/LlamaFactory, then grade my answers."
+        ],
+        "common_pitfalls": [
+          "Skipping the README/setup and misreading version-specific APIs",
+          "Confusing benchmark numbers across different datasets or evaluation settings",
+          "Treating generated explanations as evidence without checking the linked source"
+        ],
+        "next_steps": [
+          "Read the license and evidence links for hiyouga/LlamaFactory",
+          "Compare with the other top-ranked repositories in the same cluster",
+          "Build a small derivative experiment and document what changed"
+        ]
+      },
+      "memory_pack_id": "mp-hiyouga--llamafactory-ad9eaef863d8"
+    },
+    {
+      "source_url": "https://github.com/ray-project/ray",
+      "description": "Ray is an AI compute engine. Ray consists of a core distributed runtime and a set of AI Libraries for accelerating ML workloads.",
+      "stars": 44570,
+      "forks": 8418,
+      "pushed_at": "2026-12-20T20:10:40Z",
+      "last_commit_date": "2026-12-20T20:10:40Z",
+      "last_commit_sha": null,
+      "license_spdx": "Apache-2.0",
+      "topics": [
+        "data-science",
+        "deep-learning",
+        "deployment",
+        "distributed",
+        "hyperparameter-optimization",
+        "hyperparameter-search",
+        "large-language-models",
+        "llm",
+        "llm-inference",
+        "llm-serving",
+        "machine-learning",
+        "optimization",
+        "parallel",
+        "python",
+        "pytorch",
+        "ray",
+        "reinforcement-learning",
+        "rllib",
+        "serving",
+        "tensorflow"
+      ],
+      "language": "Python",
+      "archived": false,
+      "commits_30d": null,
+      "commits_90d": null,
+      "source_platform": "github",
+      "discovery_channels": [
+        "recently_active:deep_learning_architectures"
+      ],
+      "cluster_hints": [
+        "deep_learning_architectures"
+      ],
+      "evidence_links": [
+        "https://github.com/ray-project/ray",
+        "https://api.github.com/repos/ray-project/ray"
+      ],
+      "rank": 12,
+      "cluster": "deep_learning_architectures",
+      "category": "inference_optimizations",
+      "composite_score": 94.45,
+      "score_breakdown": {
+        "stars": 21.93,
+        "forks": 12.53,
+        "commit_velocity": 19.99,
+        "license_health": 15.0,
+        "maintainer_activity": 15.0,
+        "cluster_weight": 10.0
+      },
+      "license_status": "permissive_approved",
+      "repo_full_name": "ray-project/ray",
+      "reasoning_pattern": "layered neural-network architectures trained by backpropagation through differentiable computation graphs",
+      "modality": "general",
+      "agent_paradigm": "none",
+      "tool_use_pattern": "none",
+      "grok_learning_path": {
+        "prerequisites": [
+          "Python fundamentals (functions, classes, virtual environments)",
+          "Basic linear algebra and probability",
+          "Orientation in Deep Learning Architectures"
+        ],
+        "core_intuition": "Ray is an AI compute engine. Ray consists of a core distributed runtime and a set of AI Libraries for accelerating ML workloads. Core technique: layered neural-network architectures trained by backpropagation through differentiable computation graphs.",
+        "architecture_walkthrough": [
+          "Inspect: README and documentation",
+          "Inspect: core library / model source",
+          "Inspect: examples or notebooks",
+          "Inspect: tests and CI workflows"
+        ],
+        "build_and_wire_guide": [
+          "Step 1 - Set up: clone ray-project/ray, create a virtual environment and install the documented dependencies.",
+          "Step 2 - Run the smallest example end to end and inspect inputs, intermediate outputs and results.",
+          "Step 3 - Rebuild the core idea in miniature yourself: layered neural-network architectures trained by backpropagation through differentiable computation graphs.",
+          "Step 4 - Change one variable (data, depth, decoding strategy) and measure the effect.",
+          "Step 5 - Explain the result back to Grok in your own words and ask it to challenge your explanation."
+        ],
+        "grok_tutor_prompts": [
+          "Act as my tutor: explain the core idea of ray-project/ray from zero, using one concrete worked example.",
+          "Walk me through the source of ray-project/ray and point to the files that implement: layered neural-network architectures trained by backpropagation through differentiable computation graphs.",
+          "Quiz me with five questions on Deep Learning Architectures as implemented in ray-project/ray, then grade my answers."
+        ],
+        "common_pitfalls": [
+          "Skipping the README/setup and misreading version-specific APIs",
+          "Confusing benchmark numbers across different datasets or evaluation settings",
+          "Treating generated explanations as evidence without checking the linked source"
+        ],
+        "next_steps": [
+          "Read the license and evidence links for ray-project/ray",
+          "Compare with the other top-ranked repositories in the same cluster",
+          "Build a small derivative experiment and document what changed"
+        ]
+      },
+      "memory_pack_id": "mp-ray-project--ray-254f71d076e5"
+    },
+    {
+      "source_url": "https://github.com/JuliaLang/julia",
+      "description": "The Julia Programming Language",
+      "stars": 49340,
+      "forks": 5941,
+      "pushed_at": "2026-12-20T20:53:29Z",
+      "last_commit_date": "2026-12-20T20:53:29Z",
+      "last_commit_sha": null,
+      "license_spdx": "MIT",
+      "topics": [
+        "hacktoberfest",
+        "hpc",
+        "julia",
+        "julia-language",
+        "julialang",
+        "machine-learning",
+        "numerical",
+        "programming-language",
+        "science",
+        "scientific"
+      ],
+      "language": "Julia",
+      "archived": false,
+      "commits_30d": null,
+      "commits_90d": null,
+      "source_platform": "github",
+      "discovery_channels": [
+        "recently_active:ai_ml_fundamentals"
+      ],
+      "cluster_hints": [
+        "ai_ml_fundamentals"
+      ],
+      "evidence_links": [
+        "https://github.com/JuliaLang/julia",
+        "https://api.github.com/repos/JuliaLang/julia"
+      ],
+      "rank": 13,
+      "cluster": "ai_ml_fundamentals",
+      "category": "general_ai_research",
+      "composite_score": 94.18,
+      "score_breakdown": {
+        "stars": 22.13,
+        "forks": 12.05,
+        "commit_velocity": 20.0,
+        "license_health": 15.0,
+        "maintainer_activity": 15.0,
+        "cluster_weight": 10.0
+      },
+      "license_status": "permissive_approved",
+      "repo_full_name": "JuliaLang/julia",
+      "reasoning_pattern": "foundational machine-learning workflow: data preparation, model fitting, evaluation and generalization",
+      "modality": "tabular",
+      "agent_paradigm": "none",
+      "tool_use_pattern": "none",
+      "grok_learning_path": {
+        "prerequisites": [
+          "Python fundamentals (functions, classes, virtual environments)",
+          "Basic linear algebra and probability",
+          "Orientation in AI & ML Fundamentals / General AI Research"
+        ],
+        "core_intuition": "The Julia Programming Language Core technique: foundational machine-learning workflow: data preparation, model fitting, evaluation and generalization.",
+        "architecture_walkthrough": [
+          "Inspect: README and documentation",
+          "Inspect: core library / model source",
+          "Inspect: examples or notebooks",
+          "Inspect: tests and CI workflows"
+        ],
+        "build_and_wire_guide": [
+          "Step 1 - Set up: clone JuliaLang/julia, create a virtual environment and install the documented dependencies.",
+          "Step 2 - Run the smallest example end to end and inspect inputs, intermediate outputs and results.",
+          "Step 3 - Rebuild the core idea in miniature yourself: foundational machine-learning workflow: data preparation, model fitting, evaluation and generalization.",
+          "Step 4 - Change one variable (data, depth, decoding strategy) and measure the effect.",
+          "Step 5 - Explain the result back to Grok in your own words and ask it to challenge your explanation."
+        ],
+        "grok_tutor_prompts": [
+          "Act as my tutor: explain the core idea of JuliaLang/julia from zero, using one concrete worked example.",
+          "Walk me through the source of JuliaLang/julia and point to the files that implement: foundational machine-learning workflow: data preparation, model fitting, evaluation and generalization.",
+          "Quiz me with five questions on AI & ML Fundamentals / General AI Research as implemented in JuliaLang/julia, then grade my answers."
+        ],
+        "common_pitfalls": [
+          "Skipping the README/setup and misreading version-specific APIs",
+          "Confusing benchmark numbers across different datasets or evaluation settings",
+          "Treating generated explanations as evidence without checking the linked source"
+        ],
+        "next_steps": [
+          "Read the license and evidence links for JuliaLang/julia",
+          "Compare with the other top-ranked repositories in the same cluster",
+          "Build a small derivative experiment and document what changed"
+        ]
+      },
+      "memory_pack_id": "mp-julialang--julia-dbde47975f1f"
+    },
+    {
+      "source_url": "https://github.com/roboflow/supervision",
+      "description": "We write your reusable computer vision tools. 💜",
+      "stars": 52196,
+      "forks": 5035,
+      "pushed_at": "2026-12-20T22:49:09Z",
+      "last_commit_date": "2026-12-20T22:49:09Z",
+      "last_commit_sha": null,
+      "license_spdx": "MIT",
+      "topics": [
+        "classification",
+        "coco",
+        "computer-vision",
+        "deep-learning",
+        "hacktoberfest",
+        "image-processing",
+        "instance-segmentation",
+        "low-code",
+        "machine-learning",
+        "metrics",
+        "object-detection",
+        "oriented-bounding-box",
+        "pascal-voc",
+        "python",
+        "pytorch",
+        "tensorflow",
+        "tracking",
+        "video-processing",
+        "yolo"
+      ],
+      "language": "Python",
+      "archived": false,
+      "commits_30d": null,
+      "commits_90d": null,
+      "source_platform": "github",
+      "discovery_channels": [
+        "recently_active:ai_ml_fundamentals",
+        "most_starred:deep_learning_architectures",
+        "recently_active:deep_learning_architectures",
+        "most_starred:computer_vision",
+        "recently_active:computer_vision"
+      ],
+      "cluster_hints": [
+        "ai_ml_fundamentals",
+        "deep_learning_architectures",
+        "computer_vision"
+      ],
+      "evidence_links": [
+        "https://github.com/roboflow/supervision",
+        "https://api.github.com/repos/roboflow/supervision"
+      ],
+      "rank": 14,
+      "cluster": "computer_vision",
+      "category": "computer_vision",
+      "composite_score": 94.07,
+      "score_breakdown": {
+        "stars": 22.25,
+        "forks": 11.82,
+        "commit_velocity": 20.0,
+        "license_health": 15.0,
+        "maintainer_activity": 15.0,
+        "cluster_weight": 10.0
+      },
+      "license_status": "permissive_approved",
+      "repo_full_name": "roboflow/supervision",
+      "reasoning_pattern": "visual representation learning: convolutional or transformer encoders mapping pixels to features",
+      "modality": "vision",
+      "agent_paradigm": "none",
+      "tool_use_pattern": "none",
+      "grok_learning_path": {
+        "prerequisites": [
+          "Python fundamentals (functions, classes, virtual environments)",
+          "Basic linear algebra and probability",
+          "Orientation in Computer Vision"
+        ],
+        "core_intuition": "We write your reusable computer vision tools. 💜 Core technique: visual representation learning: convolutional or transformer encoders mapping pixels to features.",
+        "architecture_walkthrough": [
+          "Inspect: README and documentation",
+          "Inspect: core library / model source",
+          "Inspect: examples or notebooks",
+          "Inspect: tests and CI workflows"
+        ],
+        "build_and_wire_guide": [
+          "Step 1 - Set up: clone roboflow/supervision, create a virtual environment and install the documented dependencies.",
+          "Step 2 - Run the smallest example end to end and inspect inputs, intermediate outputs and results.",
+          "Step 3 - Rebuild the core idea in miniature yourself: visual representation learning: convolutional or transformer encoders mapping pixels to features.",
+          "Step 4 - Change one variable (data, depth, decoding strategy) and measure the effect.",
+          "Step 5 - Explain the result back to Grok in your own words and ask it to challenge your explanation."
+        ],
+        "grok_tutor_prompts": [
+          "Act as my tutor: explain the core idea of roboflow/supervision from zero, using one concrete worked example.",
+          "Walk me through the source of roboflow/supervision and point to the files that implement: visual representation learning: convolutional or transformer encoders mapping pixels to features.",
+          "Quiz me with five questions on Computer Vision as implemented in roboflow/supervision, then grade my answers."
+        ],
+        "common_pitfalls": [
+          "Skipping the README/setup and misreading version-specific APIs",
+          "Confusing benchmark numbers across different datasets or evaluation settings",
+          "Treating generated explanations as evidence without checking the linked source"
+        ],
+        "next_steps": [
+          "Read the license and evidence links for roboflow/supervision",
+          "Compare with the other top-ranked repositories in the same cluster",
+          "Build a small derivative experiment and document what changed"
+        ]
+      },
+      "memory_pack_id": "mp-roboflow--supervision-63c8ffa04267"
+    },
+    {
+      "source_url": "https://github.com/huggingface/diffusers",
+      "description": "🤗 Diffusers: State-of-the-art diffusion models for image, video, and audio generation in PyTorch.",
+      "stars": 35147,
+      "forks": 7602,
+      "pushed_at": "2026-12-20T06:33:08Z",
+      "last_commit_date": "2026-12-20T06:33:08Z",
+      "last_commit_sha": null,
+      "license_spdx": "Apache-2.0",
+      "topics": [
+        "deep-learning",
+        "diffusion",
+        "flux",
+        "image-generation",
+        "image2image",
+        "image2video",
+        "latent-diffusion-models",
+        "pytorch",
+        "qwen-image",
+        "score-based-generative-modeling",
+        "stable-diffusion",
+        "stable-diffusion-diffusers",
+        "text2image",
+        "text2video",
+        "video2video"
+      ],
+      "language": "Python",
+      "archived": false,
+      "commits_30d": null,
+      "commits_90d": null,
+      "source_platform": "github",
+      "discovery_channels": [
+        "recently_active:deep_learning_architectures"
+      ],
+      "cluster_hints": [
+        "deep_learning_architectures"
+      ],
+      "evidence_links": [
+        "https://github.com/huggingface/diffusers",
+        "https://api.github.com/repos/huggingface/diffusers"
+      ],
+      "rank": 15,
+      "cluster": "computer_vision",
+      "category": "computer_vision",
+      "composite_score": 93.76,
+      "score_breakdown": {
+        "stars": 21.44,
+        "forks": 12.39,
+        "commit_velocity": 19.96,
+        "license_health": 15.0,
+        "maintainer_activity": 14.97,
+        "cluster_weight": 10.0
+      },
+      "license_status": "permissive_approved",
+      "repo_full_name": "huggingface/diffusers",
+      "reasoning_pattern": "visual representation learning: convolutional or transformer encoders mapping pixels to features",
+      "modality": "vision",
+      "agent_paradigm": "none",
+      "tool_use_pattern": "none",
+      "grok_learning_path": {
+        "prerequisites": [
+          "Python fundamentals (functions, classes, virtual environments)",
+          "Basic linear algebra and probability",
+          "Orientation in Computer Vision"
+        ],
+        "core_intuition": "🤗 Diffusers: State-of-the-art diffusion models for image, video, and audio generation in PyTorch. Core technique: visual representation learning: convolutional or transformer encoders mapping pixels to features.",
+        "architecture_walkthrough": [
+          "Inspect: README and documentation",
+          "Inspect: core library / model source",
+          "Inspect: examples or notebooks",
+          "Inspect: tests and CI workflows"
+        ],
+        "build_and_wire_guide": [
+          "Step 1 - Set up: clone huggingface/diffusers, create a virtual environment and install the documented dependencies.",
+          "Step 2 - Run the smallest example end to end and inspect inputs, intermediate outputs and results.",
+          "Step 3 - Rebuild the core idea in miniature yourself: visual representation learning: convolutional or transformer encoders mapping pixels to features.",
+          "Step 4 - Change one variable (data, depth, decoding strategy) and measure the effect.",
+          "Step 5 - Explain the result back to Grok in your own words and ask it to challenge your explanation."
+        ],
+        "grok_tutor_prompts": [
+          "Act as my tutor: explain the core idea of huggingface/diffusers from zero, using one concrete worked example.",
+          "Walk me through the source of huggingface/diffusers and point to the files that implement: visual representation learning: convolutional or transformer encoders mapping pixels to features.",
+          "Quiz me with five questions on Computer Vision as implemented in huggingface/diffusers, then grade my answers."
+        ],
+        "common_pitfalls": [
+          "Skipping the README/setup and misreading version-specific APIs",
+          "Confusing benchmark numbers across different datasets or evaluation settings",
+          "Treating generated explanations as evidence without checking the linked source"
+        ],
+        "next_steps": [
+          "Read the license and evidence links for huggingface/diffusers",
+          "Compare with the other top-ranked repositories in the same cluster",
+          "Build a small derivative experiment and document what changed"
+        ]
+      },
+      "memory_pack_id": "mp-huggingface--diffusers-5d21f61bfcc6"
+    },
+    {
+      "source_url": "https://github.com/deepspeedai/DeepSpeed",
+      "description": "DeepSpeed is a deep learning optimization library that makes distributed training and inference easy, efficient, and effective.",
+      "stars": 43462,
+      "forks": 5133,
+      "pushed_at": "2026-12-20T16:49:33Z",
+      "last_commit_date": "2026-12-20T16:49:33Z",
+      "last_commit_sha": null,
+      "license_spdx": "Apache-2.0",
+      "topics": [
+        "billion-parameters",
+        "compression",
+        "data-parallelism",
+        "deep-learning",
+        "gpu",
+        "inference",
+        "machine-learning",
+        "mixture-of-experts",
+        "model-parallelism",
+        "pipeline-parallelism",
+        "pytorch",
+        "trillion-parameters",
+        "zero"
+      ],
+      "language": "Python",
+      "archived": false,
+      "commits_30d": null,
+      "commits_90d": null,
+      "source_platform": "github",
+      "discovery_channels": [
+        "recently_active:deep_learning_architectures"
+      ],
+      "cluster_hints": [
+        "deep_learning_architectures"
+      ],
+      "evidence_links": [
+        "https://github.com/deepspeedai/DeepSpeed",
+        "https://api.github.com/repos/deepspeedai/DeepSpeed"
+      ],
+      "rank": 16,
+      "cluster": "deep_learning_architectures",
+      "category": "inference_optimizations",
+      "composite_score": 93.69,
+      "score_breakdown": {
+        "stars": 21.87,
+        "forks": 11.84,
+        "commit_velocity": 19.99,
+        "license_health": 15.0,
+        "maintainer_activity": 14.99,
+        "cluster_weight": 10.0
+      },
+      "license_status": "permissive_approved",
+      "repo_full_name": "deepspeedai/DeepSpeed",
+      "reasoning_pattern": "layered neural-network architectures trained by backpropagation through differentiable computation graphs",
+      "modality": "general",
+      "agent_paradigm": "none",
+      "tool_use_pattern": "none",
+      "grok_learning_path": {
+        "prerequisites": [
+          "Python fundamentals (functions, classes, virtual environments)",
+          "Basic linear algebra and probability",
+          "Orientation in Deep Learning Architectures"
+        ],
+        "core_intuition": "DeepSpeed is a deep learning optimization library that makes distributed training and inference easy, efficient, and effective. Core technique: layered neural-network architectures trained by backpropagation through differentiable computation graphs.",
+        "architecture_walkthrough": [
+          "Inspect: README and documentation",
+          "Inspect: core library / model source",
+          "Inspect: examples or notebooks",
+          "Inspect: tests and CI workflows"
+        ],
+        "build_and_wire_guide": [
+          "Step 1 - Set up: clone deepspeedai/DeepSpeed, create a virtual environment and install the documented dependencies.",
+          "Step 2 - Run the smallest example end to end and inspect inputs, intermediate outputs and results.",
+          "Step 3 - Rebuild the core idea in miniature yourself: layered neural-network architectures trained by backpropagation through differentiable computation graphs.",
+          "Step 4 - Change one variable (data, depth, decoding strategy) and measure the effect.",
+          "Step 5 - Explain the result back to Grok in your own words and ask it to challenge your explanation."
+        ],
+        "grok_tutor_prompts": [
+          "Act as my tutor: explain the core idea of deepspeedai/DeepSpeed from zero, using one concrete worked example.",
+          "Walk me through the source of deepspeedai/DeepSpeed and point to the files that implement: layered neural-network architectures trained by backpropagation through differentiable computation graphs.",
+          "Quiz me with five questions on Deep Learning Architectures as implemented in deepspeedai/DeepSpeed, then grade my answers."
+        ],
+        "common_pitfalls": [
+          "Skipping the README/setup and misreading version-specific APIs",
+          "Confusing benchmark numbers across different datasets or evaluation settings",
+          "Treating generated explanations as evidence without checking the linked source"
+        ],
+        "next_steps": [
+          "Read the license and evidence links for deepspeedai/DeepSpeed",
+          "Compare with the other top-ranked repositories in the same cluster",
+          "Build a small derivative experiment and document what changed"
+        ]
+      },
+      "memory_pack_id": "mp-deepspeedai--deepspeed-19ab46a0e1f5"
+    },
+    {
+      "source_url": "https://github.com/microsoft/qlib",
+      "description": "Qlib is an AI-oriented Quant investment platform that aims to use AI tech to empower Quant Research, from exploring ideas to implementing productions. Qlib supports diverse ML modeling paradigms, including supervised learning, market dynamics modeling, and RL, and is now equipped with https://github.com/microsoft/RD-Agent to automate R&D process.",
+      "stars": 51252,
+      "forks": 8101,
+      "pushed_at": "2026-12-09T12:44:03Z",
+      "last_commit_date": "2026-12-09T12:44:03Z",
+      "last_commit_sha": null,
+      "license_spdx": "MIT",
+      "topics": [
+        "algorithmic-trading",
+        "auto-quant",
+        "deep-learning",
+        "finance",
+        "fintech",
+        "investment",
+        "machine-learning",
+        "paper",
+        "platform",
+        "python",
+        "quant",
+        "quant-dataset",
+        "quant-models",
+        "quantitative-finance",
+        "quantitative-trading",
+        "research",
+        "research-paper",
+        "stock-data"
+      ],
+      "language": "Python",
+      "archived": false,
+      "commits_30d": null,
+      "commits_90d": null,
+      "source_platform": "github",
+      "discovery_channels": [
+        "recently_active:ai_ml_fundamentals",
+        "most_starred:deep_learning_architectures",
+        "recently_active:deep_learning_architectures"
+      ],
+      "cluster_hints": [
+        "ai_ml_fundamentals",
+        "deep_learning_architectures"
+      ],
+      "evidence_links": [
+        "https://github.com/microsoft/qlib",
+        "https://api.github.com/repos/microsoft/qlib"
+      ],
+      "rank": 17,
+      "cluster": "ai_ml_fundamentals",
+      "category": "datasets",
+      "composite_score": 93.59,
+      "score_breakdown": {
+        "stars": 22.21,
+        "forks": 12.48,
+        "commit_velocity": 19.37,
+        "license_health": 15.0,
+        "maintainer_activity": 14.53,
+        "cluster_weight": 10.0
+      },
+      "license_status": "permissive_approved",
+      "repo_full_name": "microsoft/qlib",
+      "reasoning_pattern": "foundational machine-learning workflow: data preparation, model fitting, evaluation and generalization",
+      "modality": "tabular",
+      "agent_paradigm": "none",
+      "tool_use_pattern": "none",
+      "grok_learning_path": {
+        "prerequisites": [
+          "Python fundamentals (functions, classes, virtual environments)",
+          "Basic linear algebra and probability",
+          "Orientation in AI & ML Fundamentals / General AI Research"
+        ],
+        "core_intuition": "Qlib is an AI-oriented Quant investment platform that aims to use AI tech to empower Quant Research, from exploring ideas to implementing productions. Qlib supports diverse ML modeling paradigms, including supervised learning, market dynamics modeling, and RL, and is now equipped with https://github.com/microsoft/RD-Agent to automate R&D process. Core technique: foundational machine-learning workflow: data preparation, model fitting, evaluation and generalization.",
+        "architecture_walkthrough": [
+          "Inspect: README and documentation",
+          "Inspect: core library / model source",
+          "Inspect: examples or notebooks",
+          "Inspect: tests and CI workflows"
+        ],
+        "build_and_wire_guide": [
+          "Step 1 - Set up: clone microsoft/qlib, create a virtual environment and install the documented dependencies.",
+          "Step 2 - Run the smallest example end to end and inspect inputs, intermediate outputs and results.",
+          "Step 3 - Rebuild the core idea in miniature yourself: foundational machine-learning workflow: data preparation, model fitting, evaluation and generalization.",
+          "Step 4 - Change one variable (data, depth, decoding strategy) and measure the effect.",
+          "Step 5 - Explain the result back to Grok in your own words and ask it to challenge your explanation."
+        ],
+        "grok_tutor_prompts": [
+          "Act as my tutor: explain the core idea of microsoft/qlib from zero, using one concrete worked example.",
+          "Walk me through the source of microsoft/qlib and point to the files that implement: foundational machine-learning workflow: data preparation, model fitting, evaluation and generalization.",
+          "Quiz me with five questions on AI & ML Fundamentals / General AI Research as implemented in microsoft/qlib, then grade my answers."
+        ],
+        "common_pitfalls": [
+          "Skipping the README/setup and misreading version-specific APIs",
+          "Confusing benchmark numbers across different datasets or evaluation settings",
+          "Treating generated explanations as evidence without checking the linked source"
+        ],
+        "next_steps": [
+          "Read the license and evidence links for microsoft/qlib",
+          "Compare with the other top-ranked repositories in the same cluster",
+          "Build a small derivative experiment and document what changed"
+        ]
+      },
+      "memory_pack_id": "mp-microsoft--qlib-64a8bb18228b"
+    },
+    {
+      "source_url": "https://github.com/griptape-ai/griptape",
+      "description": "Modular Python framework for AI agents and workflows with chain-of-thought reasoning, tools, and memory. ",
+      "stars": 2598,
+      "forks": 283,
+      "pushed_at": "2026-12-17T20:24:11Z",
+      "last_commit_date": "2026-12-17T20:24:11Z",
+      "last_commit_sha": null,
+      "license_spdx": "Apache-2.0",
+      "topics": [
+        "ai",
+        "anthropic",
+        "claude",
+        "gpt",
+        "huggingface",
+        "llm",
+        "openai",
+        "python"
+      ],
+      "language": "Python",
+      "archived": false,
+      "commits_30d": null,
+      "commits_90d": null,
+      "source_platform": "github",
+      "discovery_channels": [
+        "most_starred:reasoning_deep_thought",
+        "recently_active:reasoning_deep_thought"
+      ],
+      "cluster_hints": [
+        "reasoning_deep_thought"
+      ],
+      "evidence_links": [
+        "https://github.com/griptape-ai/griptape",
+        "https://api.github.com/repos/griptape-ai/griptape"
+      ],
+      "rank": 18,
+      "cluster": "reasoning_deep_thought",
+      "category": "reasoning_systems",
+      "composite_score": 83.63,
+      "score_breakdown": {
+        "stars": 16.1,
+        "forks": 7.83,
+        "commit_velocity": 19.83,
+        "license_health": 15.0,
+        "maintainer_activity": 14.87,
+        "cluster_weight": 10.0
+      },
+      "license_status": "permissive_approved",
+      "repo_full_name": "griptape-ai/griptape",
+      "reasoning_pattern": "multi-step reasoning: chain-of-thought, search over thoughts, self-reflection and test-time compute",
+      "modality": "text",
+      "agent_paradigm": "none",
+      "tool_use_pattern": "none",
+      "grok_learning_path": {
+        "prerequisites": [
+          "Python fundamentals (functions, classes, virtual environments)",
+          "Basic linear algebra and probability",
+          "Orientation in Reasoning & Deep Thought Processes"
+        ],
+        "core_intuition": "Modular Python framework for AI agents and workflows with chain-of-thought reasoning, tools, and memory.  Core technique: multi-step reasoning: chain-of-thought, search over thoughts, self-reflection and test-time compute.",
+        "architecture_walkthrough": [
+          "Inspect: README and documentation",
+          "Inspect: core library / model source",
+          "Inspect: examples or notebooks",
+          "Inspect: tests and CI workflows"
+        ],
+        "build_and_wire_guide": [
+          "Step 1 - Set up: clone griptape-ai/griptape, create a virtual environment and install the documented dependencies.",
+          "Step 2 - Run the smallest example end to end and inspect inputs, intermediate outputs and results.",
+          "Step 3 - Rebuild the core idea in miniature yourself: multi-step reasoning: chain-of-thought, search over thoughts, self-reflection and test-time compute.",
+          "Step 4 - Change one variable (data, depth, decoding strategy) and measure the effect.",
+          "Step 5 - Explain the result back to Grok in your own words and ask it to challenge your explanation."
+        ],
+        "grok_tutor_prompts": [
+          "Act as my tutor: explain the core idea of griptape-ai/griptape from zero, using one concrete worked example.",
+          "Walk me through the source of griptape-ai/griptape and point to the files that implement: multi-step reasoning: chain-of-thought, search over thoughts, self-reflection and test-time compute.",
+          "Quiz me with five questions on Reasoning & Deep Thought Processes as implemented in griptape-ai/griptape, then grade my answers."
+        ],
+        "common_pitfalls": [
+          "Skipping the README/setup and misreading version-specific APIs",
+          "Confusing benchmark numbers across different datasets or evaluation settings",
+          "Treating generated explanations as evidence without checking the linked source"
+        ],
+        "next_steps": [
+          "Read the license and evidence links for griptape-ai/griptape",
+          "Compare with the other top-ranked repositories in the same cluster",
+          "Build a small derivative experiment and document what changed"
+        ]
+      },
+      "memory_pack_id": "mp-griptape-ai--griptape-ec4c4b6f87dc"
+    },
+    {
+      "source_url": "https://github.com/zjunlp/Prompt4ReasoningPapers",
+      "description": "[ACL 2023] Reasoning with Language Model Prompting: A Survey",
+      "stars": 1008,
+      "forks": 69,
+      "pushed_at": "2026-12-01T02:11:51Z",
+      "last_commit_date": "2026-12-01T02:11:51Z",
+      "last_commit_sha": null,
+      "license_spdx": "MIT",
+      "topics": [
+        "arithmetic-reasoning",
+        "artificial-intelligence",
+        "awsome-list",
+        "chain-of-thought",
+        "chatgpt",
+        "commonsense-reasoning",
+        "datasets",
+        "gpt-3",
+        "language-models",
+        "large-language-models",
+        "llm",
+        "logical-reasoning",
+        "natural-language-processing",
+        "nlp",
+        "paper-list",
+        "prompt",
+        "prompt-engineering",
+        "reasoning",
+        "survey",
+        "symbolic-reasoning"
+      ],
+      "language": null,
+      "archived": false,
+      "commits_30d": null,
+      "commits_90d": null,
+      "source_platform": "github",
+      "discovery_channels": [
+        "most_starred:reasoning_deep_thought",
+        "recently_active:reasoning_deep_thought",
+        "curated_list:atfortes/Awesome-LLM-Reasoning"
+      ],
+      "cluster_hints": [
+        "reasoning_deep_thought"
+      ],
+      "evidence_links": [
+        "https://github.com/zjunlp/Prompt4ReasoningPapers",
+        "https://api.github.com/repos/zjunlp/Prompt4ReasoningPapers",
+        "https://github.com/atfortes/Awesome-LLM-Reasoning"
+      ],
+      "rank": 19,
+      "cluster": "reasoning_deep_thought",
+      "category": "reasoning_systems",
+      "composite_score": 78.15,
+      "score_breakdown": {
+        "stars": 14.17,
+        "forks": 5.89,
+        "commit_velocity": 18.91,
+        "license_health": 15.0,
+        "maintainer_activity": 14.18,
+        "cluster_weight": 10.0
+      },
+      "license_status": "permissive_approved",
+      "repo_full_name": "zjunlp/Prompt4ReasoningPapers",
+      "reasoning_pattern": "multi-step reasoning: chain-of-thought, search over thoughts, self-reflection and test-time compute",
+      "modality": "text",
+      "agent_paradigm": "none",
+      "tool_use_pattern": "none",
+      "grok_learning_path": {
+        "prerequisites": [
+          "Python fundamentals (functions, classes, virtual environments)",
+          "Basic linear algebra and probability",
+          "Orientation in Reasoning & Deep Thought Processes"
+        ],
+        "core_intuition": "[ACL 2023] Reasoning with Language Model Prompting: A Survey Core technique: multi-step reasoning: chain-of-thought, search over thoughts, self-reflection and test-time compute.",
+        "architecture_walkthrough": [
+          "Inspect: README and documentation",
+          "Inspect: core library / model source",
+          "Inspect: examples or notebooks",
+          "Inspect: tests and CI workflows"
+        ],
+        "build_and_wire_guide": [
+          "Step 1 - Set up: clone zjunlp/Prompt4ReasoningPapers, create a virtual environment and install the documented dependencies.",
+          "Step 2 - Run the smallest example end to end and inspect inputs, intermediate outputs and results.",
+          "Step 3 - Rebuild the core idea in miniature yourself: multi-step reasoning: chain-of-thought, search over thoughts, self-reflection and test-time compute.",
+          "Step 4 - Change one variable (data, depth, decoding strategy) and measure the effect.",
+          "Step 5 - Explain the result back to Grok in your own words and ask it to challenge your explanation."
+        ],
+        "grok_tutor_prompts": [
+          "Act as my tutor: explain the core idea of zjunlp/Prompt4ReasoningPapers from zero, using one concrete worked example.",
+          "Walk me through the source of zjunlp/Prompt4ReasoningPapers and point to the files that implement: multi-step reasoning: chain-of-thought, search over thoughts, self-reflection and test-time compute.",
+          "Quiz me with five questions on Reasoning & Deep Thought Processes as implemented in zjunlp/Prompt4ReasoningPapers, then grade my answers."
+        ],
+        "common_pitfalls": [
+          "Skipping the README/setup and misreading version-specific APIs",
+          "Confusing benchmark numbers across different datasets or evaluation settings",
+          "Treating generated explanations as evidence without checking the linked source"
+        ],
+        "next_steps": [
+          "Read the license and evidence links for zjunlp/Prompt4ReasoningPapers",
+          "Compare with the other top-ranked repositories in the same cluster",
+          "Build a small derivative experiment and document what changed"
+        ]
+      },
+      "memory_pack_id": "mp-zjunlp--prompt4reasoningpapers-b32bfe806759"
+    },
+    {
+      "source_url": "https://github.com/bowang-lab/BioReason",
+      "description": "BioReason: Incentivizing Multimodal Biological Reasoning within a DNA-LLM Model  |  NeurIPS '25",
+      "stars": 407,
+      "forks": 56,
+      "pushed_at": "2026-12-07T03:16:43Z",
+      "last_commit_date": "2026-12-07T03:16:43Z",
+      "last_commit_sha": null,
+      "license_spdx": "Apache-2.0",
+      "topics": [
+        "bioinformatics",
+        "computational-biology",
+        "dna",
+        "foundation-models",
+        "grpo",
+        "large-language-models",
+        "reasoning"
+      ],
+      "language": "Jupyter Notebook",
+      "archived": false,
+      "commits_30d": null,
+      "commits_90d": null,
+      "source_platform": "github",
+      "discovery_channels": [
+        "recently_active:reasoning_deep_thought"
+      ],
+      "cluster_hints": [
+        "reasoning_deep_thought"
+      ],
+      "evidence_links": [
+        "https://github.com/bowang-lab/BioReason",
+        "https://api.github.com/repos/bowang-lab/BioReason"
+      ],
+      "rank": 20,
+      "cluster": "reasoning_deep_thought",
+      "category": "reasoning_systems",
+      "composite_score": 76.59,
+      "score_breakdown": {
+        "stars": 12.31,
+        "forks": 5.61,
+        "commit_velocity": 19.24,
+        "license_health": 15.0,
+        "maintainer_activity": 14.43,
+        "cluster_weight": 10.0
+      },
+      "license_status": "permissive_approved",
+      "repo_full_name": "bowang-lab/BioReason",
+      "reasoning_pattern": "multi-step reasoning: chain-of-thought, search over thoughts, self-reflection and test-time compute",
+      "modality": "text",
+      "agent_paradigm": "none",
+      "tool_use_pattern": "none",
+      "grok_learning_path": {
+        "prerequisites": [
+          "Python fundamentals (functions, classes, virtual environments)",
+          "Basic linear algebra and probability",
+          "Orientation in Reasoning & Deep Thought Processes"
+        ],
+        "core_intuition": "BioReason: Incentivizing Multimodal Biological Reasoning within a DNA-LLM Model  |  NeurIPS '25 Core technique: multi-step reasoning: chain-of-thought, search over thoughts, self-reflection and test-time compute.",
+        "architecture_walkthrough": [
+          "Inspect: README and documentation",
+          "Inspect: core library / model source",
+          "Inspect: examples or notebooks",
+          "Inspect: tests and CI workflows"
+        ],
+        "build_and_wire_guide": [
+          "Step 1 - Set up: clone bowang-lab/BioReason, create a virtual environment and install the documented dependencies.",
+          "Step 2 - Run the smallest example end to end and inspect inputs, intermediate outputs and results.",
+          "Step 3 - Rebuild the core idea in miniature yourself: multi-step reasoning: chain-of-thought, search over thoughts, self-reflection and test-time compute.",
+          "Step 4 - Change one variable (data, depth, decoding strategy) and measure the effect.",
+          "Step 5 - Explain the result back to Grok in your own words and ask it to challenge your explanation."
+        ],
+        "grok_tutor_prompts": [
+          "Act as my tutor: explain the core idea of bowang-lab/BioReason from zero, using one concrete worked example.",
+          "Walk me through the source of bowang-lab/BioReason and point to the files that implement: multi-step reasoning: chain-of-thought, search over thoughts, self-reflection and test-time compute.",
+          "Quiz me with five questions on Reasoning & Deep Thought Processes as implemented in bowang-lab/BioReason, then grade my answers."
+        ],
+        "common_pitfalls": [
+          "Skipping the README/setup and misreading version-specific APIs",
+          "Confusing benchmark numbers across different datasets or evaluation settings",
+          "Treating generated explanations as evidence without checking the linked source"
+        ],
+        "next_steps": [
+          "Read the license and evidence links for bowang-lab/BioReason",
+          "Compare with the other top-ranked repositories in the same cluster",
+          "Build a small derivative experiment and document what changed"
+        ]
+      },
+      "memory_pack_id": "mp-bowang-lab--bioreason-4db57dce97c8"
+    }
+  ]
+}

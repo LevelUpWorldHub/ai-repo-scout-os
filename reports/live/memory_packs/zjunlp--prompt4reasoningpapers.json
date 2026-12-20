@@ -1,0 +1,78 @@
+{
+  "repo_full_name": "zjunlp/Prompt4ReasoningPapers",
+  "source_url": "https://github.com/zjunlp/Prompt4ReasoningPapers",
+  "stars": 1008,
+  "forks": 69,
+  "last_commit_date": "2026-12-01T02:11:51Z",
+  "last_commit_sha": null,
+  "license_spdx": "MIT",
+  "license_status": "permissive_approved",
+  "cluster": "reasoning_deep_thought",
+  "category": "reasoning_systems",
+  "rank": 19,
+  "composite_score": 78.15,
+  "score_breakdown": {
+    "stars": 14.17,
+    "forks": 5.89,
+    "commit_velocity": 18.91,
+    "license_health": 15.0,
+    "maintainer_activity": 14.18,
+    "cluster_weight": 10.0
+  },
+  "description": "[ACL 2023] Reasoning with Language Model Prompting: A Survey",
+  "reasoning_pattern": "multi-step reasoning: chain-of-thought, search over thoughts, self-reflection and test-time compute",
+  "modality": "text",
+  "source_platform": "github",
+  "discovery_channels": [
+    "most_starred:reasoning_deep_thought",
+    "recently_active:reasoning_deep_thought",
+    "curated_list:atfortes/Awesome-LLM-Reasoning"
+  ],
+  "agent_paradigm": "none",
+  "tool_use_pattern": "none",
+  "grok_learning_path": {
+    "prerequisites": [
+      "Python fundamentals (functions, classes, virtual environments)",
+      "Basic linear algebra and probability",
+      "Orientation in Reasoning & Deep Thought Processes"
+    ],
+    "core_intuition": "[ACL 2023] Reasoning with Language Model Prompting: A Survey Core technique: multi-step reasoning: chain-of-thought, search over thoughts, self-reflection and test-time compute.",
+    "architecture_walkthrough": [
+      "Inspect: README and documentation",
+      "Inspect: core library / model source",
+      "Inspect: examples or notebooks",
+      "Inspect: tests and CI workflows"
+    ],
+    "build_and_wire_guide": [
+      "Step 1 - Set up: clone zjunlp/Prompt4ReasoningPapers, create a virtual environment and install the documented dependencies.",
+      "Step 2 - Run the smallest example end to end and inspect inputs, intermediate outputs and results.",
+      "Step 3 - Rebuild the core idea in miniature yourself: multi-step reasoning: chain-of-thought, search over thoughts, self-reflection and test-time compute.",
+      "Step 4 - Change one variable (data, depth, decoding strategy) and measure the effect.",
+      "Step 5 - Explain the result back to Grok in your own words and ask it to challenge your explanation."
+    ],
+    "grok_tutor_prompts": [
+      "Act as my tutor: explain the core idea of zjunlp/Prompt4ReasoningPapers from zero, using one concrete worked example.",
+      "Walk me through the source of zjunlp/Prompt4ReasoningPapers and point to the files that implement: multi-step reasoning: chain-of-thought, search over thoughts, self-reflection and test-time compute.",
+      "Quiz me with five questions on Reasoning & Deep Thought Processes as implemented in zjunlp/Prompt4ReasoningPapers, then grade my answers."
+    ],
+    "common_pitfalls": [
+      "Skipping the README/setup and misreading version-specific APIs",
+      "Confusing benchmark numbers across different datasets or evaluation settings",
+      "Treating generated explanations as evidence without checking the linked source"
+    ],
+    "next_steps": [
+      "Read the license and evidence links for zjunlp/Prompt4ReasoningPapers",
+      "Compare with the other top-ranked repositories in the same cluster",
+      "Build a small derivative experiment and document what changed"
+    ]
+  },
+  "evidence_links": [
+    "https://github.com/zjunlp/Prompt4ReasoningPapers",
+    "https://api.github.com/repos/zjunlp/Prompt4ReasoningPapers",
+    "https://github.com/atfortes/Awesome-LLM-Reasoning",
+    "https://github.com/zjunlp/Prompt4ReasoningPapers/blob/HEAD/LICENSE"
+  ],
+  "content_sha256": "b32bfe806759a46e04c3ffac8e0c5128ce29889e38dd3fdf9968949fd234ea78",
+  "pack_id": "mp-zjunlp--prompt4reasoningpapers-b32bfe806759",
+  "generated_at": "2026-12-20T22:55:09Z"
+}

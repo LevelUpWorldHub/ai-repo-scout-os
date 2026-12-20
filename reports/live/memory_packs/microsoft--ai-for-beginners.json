@@ -1,0 +1,82 @@
+{
+  "repo_full_name": "microsoft/AI-For-Beginners",
+  "source_url": "https://github.com/microsoft/AI-For-Beginners",
+  "stars": 72089,
+  "forks": 14134,
+  "last_commit_date": "2026-12-20T21:10:59Z",
+  "last_commit_sha": null,
+  "license_spdx": "MIT",
+  "license_status": "permissive_approved",
+  "cluster": "deep_learning_architectures",
+  "category": "deep_learning_frameworks",
+  "rank": 8,
+  "composite_score": 96.16,
+  "score_breakdown": {
+    "stars": 22.91,
+    "forks": 13.25,
+    "commit_velocity": 20.0,
+    "license_health": 15.0,
+    "maintainer_activity": 15.0,
+    "cluster_weight": 10.0
+  },
+  "description": "12 Weeks, 24 Lessons, AI for All!",
+  "reasoning_pattern": "layered neural-network architectures trained by backpropagation through differentiable computation graphs",
+  "modality": "general",
+  "source_platform": "github",
+  "discovery_channels": [
+    "most_starred:ai_ml_fundamentals",
+    "recently_active:ai_ml_fundamentals",
+    "most_starred:deep_learning_architectures",
+    "recently_active:deep_learning_architectures",
+    "most_starred:llms_nlp",
+    "recently_active:llms_nlp",
+    "most_starred:computer_vision",
+    "recently_active:computer_vision"
+  ],
+  "agent_paradigm": "none",
+  "tool_use_pattern": "none",
+  "grok_learning_path": {
+    "prerequisites": [
+      "Python fundamentals (functions, classes, virtual environments)",
+      "Basic linear algebra and probability",
+      "Orientation in Deep Learning Architectures"
+    ],
+    "core_intuition": "12 Weeks, 24 Lessons, AI for All! Core technique: layered neural-network architectures trained by backpropagation through differentiable computation graphs.",
+    "architecture_walkthrough": [
+      "Inspect: README and documentation",
+      "Inspect: core library / model source",
+      "Inspect: examples or notebooks",
+      "Inspect: tests and CI workflows"
+    ],
+    "build_and_wire_guide": [
+      "Step 1 - Set up: clone microsoft/AI-For-Beginners, create a virtual environment and install the documented dependencies.",
+      "Step 2 - Run the smallest example end to end and inspect inputs, intermediate outputs and results.",
+      "Step 3 - Rebuild the core idea in miniature yourself: layered neural-network architectures trained by backpropagation through differentiable computation graphs.",
+      "Step 4 - Change one variable (data, depth, decoding strategy) and measure the effect.",
+      "Step 5 - Explain the result back to Grok in your own words and ask it to challenge your explanation."
+    ],
+    "grok_tutor_prompts": [
+      "Act as my tutor: explain the core idea of microsoft/AI-For-Beginners from zero, using one concrete worked example.",
+      "Walk me through the source of microsoft/AI-For-Beginners and point to the files that implement: layered neural-network architectures trained by backpropagation through differentiable computation graphs.",
+      "Quiz me with five questions on Deep Learning Architectures as implemented in microsoft/AI-For-Beginners, then grade my answers."
+    ],
+    "common_pitfalls": [
+      "Skipping the README/setup and misreading version-specific APIs",
+      "Confusing benchmark numbers across different datasets or evaluation settings",
+      "Treating generated explanations as evidence without checking the linked source"
+    ],
+    "next_steps": [
+      "Read the license and evidence links for microsoft/AI-For-Beginners",
+      "Compare with the other top-ranked repositories in the same cluster",
+      "Build a small derivative experiment and document what changed"
+    ]
+  },
+  "evidence_links": [
+    "https://github.com/microsoft/AI-For-Beginners",
+    "https://api.github.com/repos/microsoft/AI-For-Beginners",
+    "https://github.com/microsoft/AI-For-Beginners/blob/HEAD/LICENSE"
+  ],
+  "content_sha256": "dee3f097ac66e6ace1cd4677ee86ded9cea61403e7e0d483fd4dc8daaab4a3e9",
+  "pack_id": "mp-microsoft--ai-for-beginners-dee3f097ac66",
+  "generated_at": "2026-12-20T22:55:09Z"
+}

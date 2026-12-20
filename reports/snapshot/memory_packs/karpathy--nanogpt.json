@@ -1,0 +1,73 @@
+{
+  "repo_full_name": "karpathy/nanoGPT",
+  "source_url": "https://github.com/karpathy/nanoGPT",
+  "stars": 65758,
+  "forks": 11284,
+  "last_commit_date": "2025-11-12T19:52:34Z",
+  "last_commit_sha": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291",
+  "license_spdx": "MIT",
+  "license_status": "permissive_approved",
+  "cluster": "llms_nlp",
+  "category": "llm_architectures",
+  "rank": 18,
+  "composite_score": 60.66,
+  "score_breakdown": {
+    "stars": 22.72,
+    "forks": 12.94,
+    "commit_velocity": 0.0,
+    "license_health": 15.0,
+    "maintainer_activity": 0.0,
+    "cluster_weight": 10.0
+  },
+  "description": "The simplest, fastest repository for training/finetuning medium-sized GPTs.",
+  "reasoning_pattern": "minimal GPT decoder-only transformer trained with next-token prediction",
+  "modality": "text",
+  "source_platform": "github",
+  "discovery_channels": [],
+  "agent_paradigm": "none",
+  "tool_use_pattern": "none",
+  "grok_learning_path": {
+    "prerequisites": [
+      "Python fundamentals (functions, classes, virtual environments)",
+      "Basic linear algebra and probability",
+      "Orientation in LLMs & NLP"
+    ],
+    "core_intuition": "The simplest, fastest repository for training/finetuning medium-sized GPTs. Core technique: minimal GPT decoder-only transformer trained with next-token prediction.",
+    "architecture_walkthrough": [
+      "Inspect: README and documentation",
+      "Inspect: core library / model source",
+      "Inspect: examples or notebooks",
+      "Inspect: tests and CI workflows"
+    ],
+    "build_and_wire_guide": [
+      "Step 1 - Set up: clone karpathy/nanoGPT, create a virtual environment and install the documented dependencies.",
+      "Step 2 - Run the smallest example end to end and inspect inputs, intermediate outputs and results.",
+      "Step 3 - Rebuild the core idea in miniature yourself: minimal GPT decoder-only transformer trained with next-token prediction.",
+      "Step 4 - Change one variable (data, depth, decoding strategy) and measure the effect.",
+      "Step 5 - Explain the result back to Grok in your own words and ask it to challenge your explanation."
+    ],
+    "grok_tutor_prompts": [
+      "Act as my tutor: explain the core idea of karpathy/nanoGPT from zero, using one concrete worked example.",
+      "Walk me through the source of karpathy/nanoGPT and point to the files that implement: minimal GPT decoder-only transformer trained with next-token prediction.",
+      "Quiz me with five questions on LLMs & NLP as implemented in karpathy/nanoGPT, then grade my answers."
+    ],
+    "common_pitfalls": [
+      "Skipping the README/setup and misreading version-specific APIs",
+      "Confusing benchmark numbers across different datasets or evaluation settings",
+      "Treating generated explanations as evidence without checking the linked source"
+    ],
+    "next_steps": [
+      "Read the license and evidence links for karpathy/nanoGPT",
+      "Compare with the other top-ranked repositories in the same cluster",
+      "Build a small derivative experiment and document what changed"
+    ]
+  },
+  "evidence_links": [
+    "https://github.com/karpathy/nanoGPT",
+    "https://api.github.com/repos/karpathy/nanoGPT",
+    "https://github.com/karpathy/nanoGPT/blob/HEAD/LICENSE"
+  ],
+  "content_sha256": "24df3de20e263e39670c22a66a3eefd98fea46ee805598771f929919e4a63edd",
+  "pack_id": "mp-karpathy--nanogpt-24df3de20e26",
+  "generated_at": "2026-12-20T22:55:16Z"
+}

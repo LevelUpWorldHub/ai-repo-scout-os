@@ -1,0 +1,142 @@
+[
+  {
+    "pack_id": "mp-openclaw--openclaw-7067b639ed14",
+    "repo_full_name": "openclaw/openclaw",
+    "content_sha256": "7067b639ed14905607d4abb836aa0e7780c1f66fa7f0ef266f0e01334c1b6bc1",
+    "json": "openclaw--openclaw.json",
+    "markdown": "openclaw--openclaw.md"
+  },
+  {
+    "pack_id": "mp-tensorflow--tensorflow-e0b089f909e3",
+    "repo_full_name": "tensorflow/tensorflow",
+    "content_sha256": "e0b089f909e31cee80349584674a91607e8a253458d4f25c329343c44c00cf29",
+    "json": "tensorflow--tensorflow.json",
+    "markdown": "tensorflow--tensorflow.md"
+  },
+  {
+    "pack_id": "mp-ultraworkers--claw-code-2b3ad1bc855a",
+    "repo_full_name": "ultraworkers/claw-code",
+    "content_sha256": "2b3ad1bc855a9a3a3071cc248da9ed271f75d8537ba2f5175615c0199012cfc6",
+    "json": "ultraworkers--claw-code.json",
+    "markdown": "ultraworkers--claw-code.md"
+  },
+  {
+    "pack_id": "mp-affaan-m--ecc-a2c743c022f6",
+    "repo_full_name": "affaan-m/ECC",
+    "content_sha256": "a2c743c022f6f9c2424b321417ba1d52055c363b635c8b8535163333f9b0e3ed",
+    "json": "affaan-m--ecc.json",
+    "markdown": "affaan-m--ecc.md"
+  },
+  {
+    "pack_id": "mp-huggingface--transformers-2829b64b9489",
+    "repo_full_name": "huggingface/transformers",
+    "content_sha256": "2829b64b9489bc82721d790dd44d4c253708b17e7d8c77f8f4dff185957da979",
+    "json": "huggingface--transformers.json",
+    "markdown": "huggingface--transformers.md"
+  },
+  {
+    "pack_id": "mp-opencv--opencv-2477ebacde14",
+    "repo_full_name": "opencv/opencv",
+    "content_sha256": "2477ebacde145f2801a302aca92a14e27cd958092ae6f91a2f360c703eac7c55",
+    "json": "opencv--opencv.json",
+    "markdown": "opencv--opencv.md"
+  },
+  {
+    "pack_id": "mp-rohitg00--ai-engineering-from-scratch-a018f6e011b8",
+    "repo_full_name": "rohitg00/ai-engineering-from-scratch",
+    "content_sha256": "a018f6e011b8f485d8bb7a041ce5e5368166329a28461f4bc506c84c2aaf9a3c",
+    "json": "rohitg00--ai-engineering-from-scratch.json",
+    "markdown": "rohitg00--ai-engineering-from-scratch.md"
+  },
+  {
+    "pack_id": "mp-microsoft--ai-for-beginners-dee3f097ac66",
+    "repo_full_name": "microsoft/AI-For-Beginners",
+    "content_sha256": "dee3f097ac66e6ace1cd4677ee86ded9cea61403e7e0d483fd4dc8daaab4a3e9",
+    "json": "microsoft--ai-for-beginners.json",
+    "markdown": "microsoft--ai-for-beginners.md"
+  },
+  {
+    "pack_id": "mp-tesseract-ocr--tesseract-3136d841c7a9",
+    "repo_full_name": "tesseract-ocr/tesseract",
+    "content_sha256": "3136d841c7a99aefd76e2b6b548313e2b6d5c326dc9a4d111138408b9d29b9ce",
+    "json": "tesseract-ocr--tesseract.json",
+    "markdown": "tesseract-ocr--tesseract.md"
+  },
+  {
+    "pack_id": "mp-jingyaogong--minimind-98510da83a03",
+    "repo_full_name": "jingyaogong/minimind",
+    "content_sha256": "98510da83a03ceb23c7e19a21836b862fc6e7088bf1c1c5606993ab93988a90c",
+    "json": "jingyaogong--minimind.json",
+    "markdown": "jingyaogong--minimind.md"
+  },
+  {
+    "pack_id": "mp-hiyouga--llamafactory-ad9eaef863d8",
+    "repo_full_name": "hiyouga/LlamaFactory",
+    "content_sha256": "ad9eaef863d8ca47a1e0a3d3df19b5fa8697029b49ea9f8577e05306d46946c2",
+    "json": "hiyouga--llamafactory.json",
+    "markdown": "hiyouga--llamafactory.md"
+  },
+  {
+    "pack_id": "mp-ray-project--ray-254f71d076e5",
+    "repo_full_name": "ray-project/ray",
+    "content_sha256": "254f71d076e5ffb5ad9ae8d06607a9cea46a6adac2642077c0a7a85310b5c7dd",
+    "json": "ray-project--ray.json",
+    "markdown": "ray-project--ray.md"
+  },
+  {
+    "pack_id": "mp-julialang--julia-dbde47975f1f",
+    "repo_full_name": "JuliaLang/julia",
+    "content_sha256": "dbde47975f1f5d999a17c1de311549bfcbb0620631933b14716371ea99b0c061",
+    "json": "julialang--julia.json",
+    "markdown": "julialang--julia.md"
+  },
+  {
+    "pack_id": "mp-roboflow--supervision-63c8ffa04267",
+    "repo_full_name": "roboflow/supervision",
+    "content_sha256": "63c8ffa042675df84cc6626ee026619eb3f03bb039dedeaa97d46824b4f17497",
+    "json": "roboflow--supervision.json",
+    "markdown": "roboflow--supervision.md"
+  },
+  {
+    "pack_id": "mp-huggingface--diffusers-5d21f61bfcc6",
+    "repo_full_name": "huggingface/diffusers",
+    "content_sha256": "5d21f61bfcc6ea62e600e7e501ebbb29eeb3c6ec21a37f2840377e6041f70553",
+    "json": "huggingface--diffusers.json",
+    "markdown": "huggingface--diffusers.md"
+  },
+  {
+    "pack_id": "mp-deepspeedai--deepspeed-19ab46a0e1f5",
+    "repo_full_name": "deepspeedai/DeepSpeed",
+    "content_sha256": "19ab46a0e1f533f23e4d92685b0890d473a68f98076a9bfd8979e2a4144aa7ed",
+    "json": "deepspeedai--deepspeed.json",
+    "markdown": "deepspeedai--deepspeed.md"
+  },
+  {
+    "pack_id": "mp-microsoft--qlib-64a8bb18228b",
+    "repo_full_name": "microsoft/qlib",
+    "content_sha256": "64a8bb18228bf9f908c51f7f41f8673832b660d5fb5dc2b1c24b9f5ca57649f7",
+    "json": "microsoft--qlib.json",
+    "markdown": "microsoft--qlib.md"
+  },
+  {
+    "pack_id": "mp-griptape-ai--griptape-ec4c4b6f87dc",
+    "repo_full_name": "griptape-ai/griptape",
+    "content_sha256": "ec4c4b6f87dc4bbdc6afcf2803367d162f2a1726d7d2b05086f3e489090e9e1b",
+    "json": "griptape-ai--griptape.json",
+    "markdown": "griptape-ai--griptape.md"
+  },
+  {
+    "pack_id": "mp-zjunlp--prompt4reasoningpapers-b32bfe806759",
+    "repo_full_name": "zjunlp/Prompt4ReasoningPapers",
+    "content_sha256": "b32bfe806759a46e04c3ffac8e0c5128ce29889e38dd3fdf9968949fd234ea78",
+    "json": "zjunlp--prompt4reasoningpapers.json",
+    "markdown": "zjunlp--prompt4reasoningpapers.md"
+  },
+  {
+    "pack_id": "mp-bowang-lab--bioreason-4db57dce97c8",
+    "repo_full_name": "bowang-lab/BioReason",
+    "content_sha256": "4db57dce97c82e3fea03deaf28f540f498dad402df5a28a50102d083084266c8",
+    "json": "bowang-lab--bioreason.json",
+    "markdown": "bowang-lab--bioreason.md"
+  }
+]

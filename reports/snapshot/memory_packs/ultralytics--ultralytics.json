@@ -1,0 +1,73 @@
+{
+  "repo_full_name": "ultralytics/ultralytics",
+  "source_url": "https://github.com/ultralytics/ultralytics",
+  "stars": 64400,
+  "forks": 12114,
+  "last_commit_date": "2026-12-20T20:54:35Z",
+  "last_commit_sha": "e64ea9ee22460eca3a8b88a8b49f44da03004eac",
+  "license_spdx": "AGPL-3.0",
+  "license_status": "copyleft_review_required",
+  "cluster": "computer_vision",
+  "category": "computer_vision",
+  "rank": 13,
+  "composite_score": 86.19,
+  "score_breakdown": {
+    "stars": 22.68,
+    "forks": 13.03,
+    "commit_velocity": 19.48,
+    "license_health": 6.0,
+    "maintainer_activity": 15.0,
+    "cluster_weight": 10.0
+  },
+  "description": "Ultralytics YOLO27, YOLO26, YOLO11, YOLOv8 — object detection, instance segmentation, semantic segmentation, image classification, pose estimation, object tracking",
+  "reasoning_pattern": "visual representation learning: convolutional or transformer encoders mapping pixels to features",
+  "modality": "vision",
+  "source_platform": "github",
+  "discovery_channels": [],
+  "agent_paradigm": "none",
+  "tool_use_pattern": "none",
+  "grok_learning_path": {
+    "prerequisites": [
+      "Python fundamentals (functions, classes, virtual environments)",
+      "Basic linear algebra and probability",
+      "Orientation in Computer Vision"
+    ],
+    "core_intuition": "Ultralytics YOLO27, YOLO26, YOLO11, YOLOv8 — object detection, instance segmentation, semantic segmentation, image classification, pose estimation, object tracking Core technique: visual representation learning: convolutional or transformer encoders mapping pixels to features.",
+    "architecture_walkthrough": [
+      "Inspect: README and documentation",
+      "Inspect: core library / model source",
+      "Inspect: examples or notebooks",
+      "Inspect: tests and CI workflows"
+    ],
+    "build_and_wire_guide": [
+      "Step 1 - Set up: clone ultralytics/ultralytics, create a virtual environment and install the documented dependencies.",
+      "Step 2 - Run the smallest example end to end and inspect inputs, intermediate outputs and results.",
+      "Step 3 - Rebuild the core idea in miniature yourself: visual representation learning: convolutional or transformer encoders mapping pixels to features.",
+      "Step 4 - Change one variable (data, depth, decoding strategy) and measure the effect.",
+      "Step 5 - Explain the result back to Grok in your own words and ask it to challenge your explanation."
+    ],
+    "grok_tutor_prompts": [
+      "Act as my tutor: explain the core idea of ultralytics/ultralytics from zero, using one concrete worked example.",
+      "Walk me through the source of ultralytics/ultralytics and point to the files that implement: visual representation learning: convolutional or transformer encoders mapping pixels to features.",
+      "Quiz me with five questions on Computer Vision as implemented in ultralytics/ultralytics, then grade my answers."
+    ],
+    "common_pitfalls": [
+      "Skipping the README/setup and misreading version-specific APIs",
+      "Confusing benchmark numbers across different datasets or evaluation settings",
+      "Treating generated explanations as evidence without checking the linked source"
+    ],
+    "next_steps": [
+      "Read the license and evidence links for ultralytics/ultralytics",
+      "Compare with the other top-ranked repositories in the same cluster",
+      "Build a small derivative experiment and document what changed"
+    ]
+  },
+  "evidence_links": [
+    "https://github.com/ultralytics/ultralytics",
+    "https://api.github.com/repos/ultralytics/ultralytics",
+    "https://github.com/ultralytics/ultralytics/blob/HEAD/LICENSE"
+  ],
+  "content_sha256": "e9aecb49f8ddb1f5641645548b8a2a86df1d8c95b622aff80f9ca1f05954a0da",
+  "pack_id": "mp-ultralytics--ultralytics-e9aecb49f8dd",
+  "generated_at": "2026-12-20T22:55:16Z"
+}

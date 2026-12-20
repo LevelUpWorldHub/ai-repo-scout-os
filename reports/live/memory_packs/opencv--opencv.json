@@ -1,0 +1,78 @@
+{
+  "repo_full_name": "opencv/opencv",
+  "source_url": "https://github.com/opencv/opencv",
+  "stars": 92116,
+  "forks": 57183,
+  "last_commit_date": "2026-12-20T14:20:35Z",
+  "last_commit_sha": "d3c691a2abe128d05a0f772501002c83ae0fffec",
+  "license_spdx": "Apache-2.0",
+  "license_status": "permissive_approved",
+  "cluster": "computer_vision",
+  "category": "computer_vision",
+  "rank": 6,
+  "composite_score": 97.94,
+  "score_breakdown": {
+    "stars": 23.41,
+    "forks": 15.0,
+    "commit_velocity": 19.54,
+    "license_health": 15.0,
+    "maintainer_activity": 14.99,
+    "cluster_weight": 10.0
+  },
+  "description": "Open Source Computer Vision Library",
+  "reasoning_pattern": "visual representation learning: convolutional or transformer encoders mapping pixels to features",
+  "modality": "vision",
+  "source_platform": "github",
+  "discovery_channels": [
+    "most_starred:deep_learning_architectures",
+    "recently_active:deep_learning_architectures",
+    "most_starred:computer_vision",
+    "recently_active:computer_vision"
+  ],
+  "agent_paradigm": "none",
+  "tool_use_pattern": "none",
+  "grok_learning_path": {
+    "prerequisites": [
+      "Python fundamentals (functions, classes, virtual environments)",
+      "Basic linear algebra and probability",
+      "Orientation in Computer Vision"
+    ],
+    "core_intuition": "Open Source Computer Vision Library Core technique: visual representation learning: convolutional or transformer encoders mapping pixels to features.",
+    "architecture_walkthrough": [
+      "Inspect: README and documentation",
+      "Inspect: core library / model source",
+      "Inspect: examples or notebooks",
+      "Inspect: tests and CI workflows"
+    ],
+    "build_and_wire_guide": [
+      "Step 1 - Set up: clone opencv/opencv, create a virtual environment and install the documented dependencies.",
+      "Step 2 - Run the smallest example end to end and inspect inputs, intermediate outputs and results.",
+      "Step 3 - Rebuild the core idea in miniature yourself: visual representation learning: convolutional or transformer encoders mapping pixels to features.",
+      "Step 4 - Change one variable (data, depth, decoding strategy) and measure the effect.",
+      "Step 5 - Explain the result back to Grok in your own words and ask it to challenge your explanation."
+    ],
+    "grok_tutor_prompts": [
+      "Act as my tutor: explain the core idea of opencv/opencv from zero, using one concrete worked example.",
+      "Walk me through the source of opencv/opencv and point to the files that implement: visual representation learning: convolutional or transformer encoders mapping pixels to features.",
+      "Quiz me with five questions on Computer Vision as implemented in opencv/opencv, then grade my answers."
+    ],
+    "common_pitfalls": [
+      "Skipping the README/setup and misreading version-specific APIs",
+      "Confusing benchmark numbers across different datasets or evaluation settings",
+      "Treating generated explanations as evidence without checking the linked source"
+    ],
+    "next_steps": [
+      "Read the license and evidence links for opencv/opencv",
+      "Compare with the other top-ranked repositories in the same cluster",
+      "Build a small derivative experiment and document what changed"
+    ]
+  },
+  "evidence_links": [
+    "https://github.com/opencv/opencv",
+    "https://api.github.com/repos/opencv/opencv",
+    "https://github.com/opencv/opencv/blob/HEAD/LICENSE"
+  ],
+  "content_sha256": "2477ebacde145f2801a302aca92a14e27cd958092ae6f91a2f360c703eac7c55",
+  "pack_id": "mp-opencv--opencv-2477ebacde14",
+  "generated_at": "2026-12-20T22:55:09Z"
+}

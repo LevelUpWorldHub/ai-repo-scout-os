@@ -1,0 +1,73 @@
+{
+  "repo_full_name": "jax-ml/jax",
+  "source_url": "https://github.com/jax-ml/jax",
+  "stars": 36812,
+  "forks": 4013,
+  "last_commit_date": "2026-12-20T08:05:15Z",
+  "last_commit_sha": "7f1f22d57bb7423f282fad741346a0c2ea528943",
+  "license_spdx": "Apache-2.0",
+  "license_status": "permissive_approved",
+  "cluster": "deep_learning_architectures",
+  "category": "deep_learning_frameworks",
+  "rank": 7,
+  "composite_score": 93.0,
+  "score_breakdown": {
+    "stars": 21.53,
+    "forks": 11.5,
+    "commit_velocity": 20.0,
+    "license_health": 15.0,
+    "maintainer_activity": 14.97,
+    "cluster_weight": 10.0
+  },
+  "description": "Composable transformations of Python+NumPy programs: differentiate, vectorize, JIT to GPU/TPU, and more",
+  "reasoning_pattern": "layered neural-network architectures trained by backpropagation through differentiable computation graphs",
+  "modality": "general",
+  "source_platform": "github",
+  "discovery_channels": [],
+  "agent_paradigm": "none",
+  "tool_use_pattern": "none",
+  "grok_learning_path": {
+    "prerequisites": [
+      "Python fundamentals (functions, classes, virtual environments)",
+      "Basic linear algebra and probability",
+      "Orientation in Deep Learning Architectures"
+    ],
+    "core_intuition": "Composable transformations of Python+NumPy programs: differentiate, vectorize, JIT to GPU/TPU, and more Core technique: layered neural-network architectures trained by backpropagation through differentiable computation graphs.",
+    "architecture_walkthrough": [
+      "Inspect: README and documentation",
+      "Inspect: core library / model source",
+      "Inspect: examples or notebooks",
+      "Inspect: tests and CI workflows"
+    ],
+    "build_and_wire_guide": [
+      "Step 1 - Set up: clone jax-ml/jax, create a virtual environment and install the documented dependencies.",
+      "Step 2 - Run the smallest example end to end and inspect inputs, intermediate outputs and results.",
+      "Step 3 - Rebuild the core idea in miniature yourself: layered neural-network architectures trained by backpropagation through differentiable computation graphs.",
+      "Step 4 - Change one variable (data, depth, decoding strategy) and measure the effect.",
+      "Step 5 - Explain the result back to Grok in your own words and ask it to challenge your explanation."
+    ],
+    "grok_tutor_prompts": [
+      "Act as my tutor: explain the core idea of jax-ml/jax from zero, using one concrete worked example.",
+      "Walk me through the source of jax-ml/jax and point to the files that implement: layered neural-network architectures trained by backpropagation through differentiable computation graphs.",
+      "Quiz me with five questions on Deep Learning Architectures as implemented in jax-ml/jax, then grade my answers."
+    ],
+    "common_pitfalls": [
+      "Skipping the README/setup and misreading version-specific APIs",
+      "Confusing benchmark numbers across different datasets or evaluation settings",
+      "Treating generated explanations as evidence without checking the linked source"
+    ],
+    "next_steps": [
+      "Read the license and evidence links for jax-ml/jax",
+      "Compare with the other top-ranked repositories in the same cluster",
+      "Build a small derivative experiment and document what changed"
+    ]
+  },
+  "evidence_links": [
+    "https://github.com/jax-ml/jax",
+    "https://api.github.com/repos/jax-ml/jax",
+    "https://github.com/jax-ml/jax/blob/HEAD/LICENSE"
+  ],
+  "content_sha256": "5646a6779664a129b8d1bc18da263e7640a08c432ffc8b51f914fb1eb972b656",
+  "pack_id": "mp-jax-ml--jax-5646a6779664",
+  "generated_at": "2026-12-20T22:55:16Z"
+}

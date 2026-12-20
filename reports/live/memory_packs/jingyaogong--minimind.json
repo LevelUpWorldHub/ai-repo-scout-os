@@ -1,0 +1,76 @@
+{
+  "repo_full_name": "jingyaogong/minimind",
+  "source_url": "https://github.com/jingyaogong/minimind",
+  "stars": 77602,
+  "forks": 10086,
+  "last_commit_date": "2026-12-17T13:10:40Z",
+  "last_commit_sha": null,
+  "license_spdx": "Apache-2.0",
+  "license_status": "permissive_approved",
+  "cluster": "llms_nlp",
+  "category": "llm_architectures",
+  "rank": 10,
+  "composite_score": 95.51,
+  "score_breakdown": {
+    "stars": 23.06,
+    "forks": 12.78,
+    "commit_velocity": 19.81,
+    "license_health": 15.0,
+    "maintainer_activity": 14.86,
+    "cluster_weight": 10.0
+  },
+  "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+  "reasoning_pattern": "transformer language modeling with attention, tokenization and autoregressive generation",
+  "modality": "text",
+  "source_platform": "github",
+  "discovery_channels": [
+    "most_starred:ai_ml_fundamentals",
+    "recently_active:ai_ml_fundamentals"
+  ],
+  "agent_paradigm": "none",
+  "tool_use_pattern": "none",
+  "grok_learning_path": {
+    "prerequisites": [
+      "Python fundamentals (functions, classes, virtual environments)",
+      "Basic linear algebra and probability",
+      "Orientation in LLMs & NLP"
+    ],
+    "core_intuition": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. Core technique: transformer language modeling with attention, tokenization and autoregressive generation.",
+    "architecture_walkthrough": [
+      "Inspect: README and documentation",
+      "Inspect: core library / model source",
+      "Inspect: examples or notebooks",
+      "Inspect: tests and CI workflows"
+    ],
+    "build_and_wire_guide": [
+      "Step 1 - Set up: clone jingyaogong/minimind, create a virtual environment and install the documented dependencies.",
+      "Step 2 - Run the smallest example end to end and inspect inputs, intermediate outputs and results.",
+      "Step 3 - Rebuild the core idea in miniature yourself: transformer language modeling with attention, tokenization and autoregressive generation.",
+      "Step 4 - Change one variable (data, depth, decoding strategy) and measure the effect.",
+      "Step 5 - Explain the result back to Grok in your own words and ask it to challenge your explanation."
+    ],
+    "grok_tutor_prompts": [
+      "Act as my tutor: explain the core idea of jingyaogong/minimind from zero, using one concrete worked example.",
+      "Walk me through the source of jingyaogong/minimind and point to the files that implement: transformer language modeling with attention, tokenization and autoregressive generation.",
+      "Quiz me with five questions on LLMs & NLP as implemented in jingyaogong/minimind, then grade my answers."
+    ],
+    "common_pitfalls": [
+      "Skipping the README/setup and misreading version-specific APIs",
+      "Confusing benchmark numbers across different datasets or evaluation settings",
+      "Treating generated explanations as evidence without checking the linked source"
+    ],
+    "next_steps": [
+      "Read the license and evidence links for jingyaogong/minimind",
+      "Compare with the other top-ranked repositories in the same cluster",
+      "Build a small derivative experiment and document what changed"
+    ]
+  },
+  "evidence_links": [
+    "https://github.com/jingyaogong/minimind",
+    "https://api.github.com/repos/jingyaogong/minimind",
+    "https://github.com/jingyaogong/minimind/blob/HEAD/LICENSE"
+  ],
+  "content_sha256": "98510da83a03ceb23c7e19a21836b862fc6e7088bf1c1c5606993ab93988a90c",
+  "pack_id": "mp-jingyaogong--minimind-98510da83a03",
+  "generated_at": "2026-12-20T22:55:09Z"
+}

@@ -1,0 +1,74 @@
+{
+  "repo_full_name": "rasbt/reasoning-from-scratch",
+  "source_url": "https://github.com/rasbt/reasoning-from-scratch",
+  "stars": 6253,
+  "forks": 1048,
+  "last_commit_date": "2026-12-03T02:22:00Z",
+  "last_commit_sha": "4a43236459670b92989a5771a9ca31c506ab0c9c",
+  "license_spdx": "Apache-2.0",
+  "license_status": "permissive_approved",
+  "cluster": "reasoning_deep_thought",
+  "category": "reasoning_systems",
+  "rank": 15,
+  "composite_score": 72.72,
+  "score_breakdown": {
+    "stars": 17.9,
+    "forks": 9.64,
+    "commit_velocity": 5.91,
+    "license_health": 15.0,
+    "maintainer_activity": 14.27,
+    "cluster_weight": 10.0
+  },
+  "description": "Implement a reasoning LLM in PyTorch from scratch, step by step",
+  "reasoning_pattern": "chain-of-thought with self-consistency voting, self-refinement, inference-time scaling, RL with verifiable rewards (GRPO) and distillation",
+  "modality": "text",
+  "source_platform": "github",
+  "discovery_channels": [],
+  "agent_paradigm": "none",
+  "tool_use_pattern": "none",
+  "grok_learning_path": {
+    "prerequisites": [
+      "Python fundamentals (functions, classes, virtual environments)",
+      "Basic linear algebra and probability",
+      "Orientation in Reasoning & Deep Thought Processes"
+    ],
+    "core_intuition": "Build a reasoning LLM from scratch in plain PyTorch on top of a Qwen3 base model. Core technique: chain-of-thought with self-consistency voting, self-refinement, inference-time scaling, RL with verifiable rewards (GRPO) and distillation.",
+    "architecture_walkthrough": [
+      "Inspect: qwen3 base model",
+      "Inspect: MATH-500 evaluation",
+      "Inspect: self_consistency_vote",
+      "Inspect: self_refinement_loop",
+      "Inspect: compute_grpo_loss"
+    ],
+    "build_and_wire_guide": [
+      "Step 1 - Set up: clone rasbt/reasoning-from-scratch, create a virtual environment and install the documented dependencies.",
+      "Step 2 - Run the smallest example end to end and inspect inputs, intermediate outputs and results.",
+      "Step 3 - Rebuild the core idea in miniature yourself: chain-of-thought with self-consistency voting, self-refinement, inference-time scaling, RL with verifiable rewards (GRPO) and distillation.",
+      "Step 4 - Change one variable (data, depth, decoding strategy) and measure the effect.",
+      "Step 5 - Explain the result back to Grok in your own words and ask it to challenge your explanation."
+    ],
+    "grok_tutor_prompts": [
+      "Act as my tutor: explain the core idea of rasbt/reasoning-from-scratch from zero, using one concrete worked example.",
+      "Walk me through the source of rasbt/reasoning-from-scratch and point to the files that implement: chain-of-thought with self-consistency voting, self-refinement, inference-time scaling, RL with verifiable rewards (GRPO) and distillation.",
+      "Quiz me with five questions on Reasoning & Deep Thought Processes as implemented in rasbt/reasoning-from-scratch, then grade my answers."
+    ],
+    "common_pitfalls": [
+      "Skipping the README/setup and misreading version-specific APIs",
+      "Confusing benchmark numbers across different datasets or evaluation settings",
+      "Treating generated explanations as evidence without checking the linked source"
+    ],
+    "next_steps": [
+      "Read the license and evidence links for rasbt/reasoning-from-scratch",
+      "Compare with the other top-ranked repositories in the same cluster",
+      "Build a small derivative experiment and document what changed"
+    ]
+  },
+  "evidence_links": [
+    "https://github.com/rasbt/reasoning-from-scratch",
+    "https://api.github.com/repos/rasbt/reasoning-from-scratch",
+    "https://github.com/rasbt/reasoning-from-scratch/blob/HEAD/LICENSE"
+  ],
+  "content_sha256": "463d605ca1a4b407383a7557ad904105ab55d4c996f9cdc6e2c8fe97454156aa",
+  "pack_id": "mp-rasbt--reasoning-from-scratch-463d605ca1a4",
+  "generated_at": "2026-12-20T22:55:16Z"
+}

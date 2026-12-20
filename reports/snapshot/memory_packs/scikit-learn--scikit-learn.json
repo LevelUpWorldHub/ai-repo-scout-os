@@ -1,0 +1,73 @@
+{
+  "repo_full_name": "scikit-learn/scikit-learn",
+  "source_url": "https://github.com/scikit-learn/scikit-learn",
+  "stars": 68634,
+  "forks": 27819,
+  "last_commit_date": "2026-12-20T09:09:05Z",
+  "last_commit_sha": "3426b1c6a974eff135d8a36291f96203fad0a4db",
+  "license_spdx": "BSD-3-Clause",
+  "license_status": "permissive_approved",
+  "cluster": "ai_ml_fundamentals",
+  "category": "general_ai_research",
+  "rank": 8,
+  "composite_score": 92.46,
+  "score_breakdown": {
+    "stars": 22.81,
+    "forks": 14.19,
+    "commit_velocity": 15.48,
+    "license_health": 15.0,
+    "maintainer_activity": 14.98,
+    "cluster_weight": 10.0
+  },
+  "description": "scikit-learn: machine learning in Python",
+  "reasoning_pattern": "classical supervised/unsupervised learning via the fit/predict/transform estimator API",
+  "modality": "tabular",
+  "source_platform": "github",
+  "discovery_channels": [],
+  "agent_paradigm": "none",
+  "tool_use_pattern": "none",
+  "grok_learning_path": {
+    "prerequisites": [
+      "Python fundamentals (functions, classes, virtual environments)",
+      "Basic linear algebra and probability",
+      "Orientation in AI & ML Fundamentals / General AI Research"
+    ],
+    "core_intuition": "scikit-learn: machine learning in Python Core technique: classical supervised/unsupervised learning via the fit/predict/transform estimator API.",
+    "architecture_walkthrough": [
+      "Inspect: README and documentation",
+      "Inspect: core library / model source",
+      "Inspect: examples or notebooks",
+      "Inspect: tests and CI workflows"
+    ],
+    "build_and_wire_guide": [
+      "Step 1 - Set up: clone scikit-learn/scikit-learn, create a virtual environment and install the documented dependencies.",
+      "Step 2 - Run the smallest example end to end and inspect inputs, intermediate outputs and results.",
+      "Step 3 - Rebuild the core idea in miniature yourself: classical supervised/unsupervised learning via the fit/predict/transform estimator API.",
+      "Step 4 - Change one variable (data, depth, decoding strategy) and measure the effect.",
+      "Step 5 - Explain the result back to Grok in your own words and ask it to challenge your explanation."
+    ],
+    "grok_tutor_prompts": [
+      "Act as my tutor: explain the core idea of scikit-learn/scikit-learn from zero, using one concrete worked example.",
+      "Walk me through the source of scikit-learn/scikit-learn and point to the files that implement: classical supervised/unsupervised learning via the fit/predict/transform estimator API.",
+      "Quiz me with five questions on AI & ML Fundamentals / General AI Research as implemented in scikit-learn/scikit-learn, then grade my answers."
+    ],
+    "common_pitfalls": [
+      "Skipping the README/setup and misreading version-specific APIs",
+      "Confusing benchmark numbers across different datasets or evaluation settings",
+      "Treating generated explanations as evidence without checking the linked source"
+    ],
+    "next_steps": [
+      "Read the license and evidence links for scikit-learn/scikit-learn",
+      "Compare with the other top-ranked repositories in the same cluster",
+      "Build a small derivative experiment and document what changed"
+    ]
+  },
+  "evidence_links": [
+    "https://github.com/scikit-learn/scikit-learn",
+    "https://api.github.com/repos/scikit-learn/scikit-learn",
+    "https://github.com/scikit-learn/scikit-learn/blob/HEAD/LICENSE"
+  ],
+  "content_sha256": "3d144611616de76097df25a3363fe03acdc5b2c8abb9d69baaa71d6f1370c33d",
+  "pack_id": "mp-scikit-learn--scikit-learn-3d144611616d",
+  "generated_at": "2026-12-20T22:55:16Z"
+}

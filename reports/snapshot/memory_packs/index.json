@@ -1,0 +1,142 @@
+[
+  {
+    "pack_id": "mp-tensorflow--tensorflow-91449a636052",
+    "repo_full_name": "tensorflow/tensorflow",
+    "content_sha256": "91449a636052f0ace09c0610c7447e59246dbea2bc94215edcb71075748f9c3d",
+    "json": "tensorflow--tensorflow.json",
+    "markdown": "tensorflow--tensorflow.md"
+  },
+  {
+    "pack_id": "mp-huggingface--transformers-bcb9e3f53467",
+    "repo_full_name": "huggingface/transformers",
+    "content_sha256": "bcb9e3f53467c524bb6c27f0bc84483c5135eb0e91dbb9f4b7cf01ba6e9faeaa",
+    "json": "huggingface--transformers.json",
+    "markdown": "huggingface--transformers.md"
+  },
+  {
+    "pack_id": "mp-ggml-org--llama.cpp-07910effcc8b",
+    "repo_full_name": "ggml-org/llama.cpp",
+    "content_sha256": "07910effcc8bcb72df68565ff031a31eee01f27486b0b76fb2b83a783a5a4999",
+    "json": "ggml-org--llama.cpp.json",
+    "markdown": "ggml-org--llama.cpp.md"
+  },
+  {
+    "pack_id": "mp-opencv--opencv-87f0255076de",
+    "repo_full_name": "opencv/opencv",
+    "content_sha256": "87f0255076de7d8b0881bafaf75dffb28a6f78838ceca22e042c645ecb766836",
+    "json": "opencv--opencv.json",
+    "markdown": "opencv--opencv.md"
+  },
+  {
+    "pack_id": "mp-vllm-project--vllm-cf7f2b57e989",
+    "repo_full_name": "vllm-project/vllm",
+    "content_sha256": "cf7f2b57e989db8912dcdc56c025876868d22db870d7165001c8e689c829c4a3",
+    "json": "vllm-project--vllm.json",
+    "markdown": "vllm-project--vllm.md"
+  },
+  {
+    "pack_id": "mp-browser-use--browser-use-b86f035e38b9",
+    "repo_full_name": "browser-use/browser-use",
+    "content_sha256": "b86f035e38b96230c3d6146d7c823b178a4258da59aa86db80e79b1938e21e73",
+    "json": "browser-use--browser-use.json",
+    "markdown": "browser-use--browser-use.md"
+  },
+  {
+    "pack_id": "mp-jax-ml--jax-5646a6779664",
+    "repo_full_name": "jax-ml/jax",
+    "content_sha256": "5646a6779664a129b8d1bc18da263e7640a08c432ffc8b51f914fb1eb972b656",
+    "json": "jax-ml--jax.json",
+    "markdown": "jax-ml--jax.md"
+  },
+  {
+    "pack_id": "mp-scikit-learn--scikit-learn-3d144611616d",
+    "repo_full_name": "scikit-learn/scikit-learn",
+    "content_sha256": "3d144611616de76097df25a3363fe03acdc5b2c8abb9d69baaa71d6f1370c33d",
+    "json": "scikit-learn--scikit-learn.json",
+    "markdown": "scikit-learn--scikit-learn.md"
+  },
+  {
+    "pack_id": "mp-crewaiinc--crewai-11a75b86f1dc",
+    "repo_full_name": "crewAIInc/crewAI",
+    "content_sha256": "11a75b86f1dc845fea0ba9615c30afcd76dfcf4a88489bc09f9c20652617f3a9",
+    "json": "crewaiinc--crewai.json",
+    "markdown": "crewaiinc--crewai.md"
+  },
+  {
+    "pack_id": "mp-keras-team--keras-0cda8f64e16b",
+    "repo_full_name": "keras-team/keras",
+    "content_sha256": "0cda8f64e16b38b1b36d9218999dcb166512b888c5558973d9d07d8c9cce9d34",
+    "json": "keras-team--keras.json",
+    "markdown": "keras-team--keras.md"
+  },
+  {
+    "pack_id": "mp-microsoft--ml-for-beginners-3988090a89d0",
+    "repo_full_name": "microsoft/ML-For-Beginners",
+    "content_sha256": "3988090a89d09e85bae3ce25853940d52e4a98e674091d88772eb324c70d57c5",
+    "json": "microsoft--ml-for-beginners.json",
+    "markdown": "microsoft--ml-for-beginners.md"
+  },
+  {
+    "pack_id": "mp-langchain-ai--langgraph-8b87d3dfe98a",
+    "repo_full_name": "langchain-ai/langgraph",
+    "content_sha256": "8b87d3dfe98ae1a4230063ea76cc50bc06dfea100637f97a30140140d09a33e7",
+    "json": "langchain-ai--langgraph.json",
+    "markdown": "langchain-ai--langgraph.md"
+  },
+  {
+    "pack_id": "mp-ultralytics--ultralytics-e9aecb49f8dd",
+    "repo_full_name": "ultralytics/ultralytics",
+    "content_sha256": "e9aecb49f8ddb1f5641645548b8a2a86df1d8c95b622aff80f9ca1f05954a0da",
+    "json": "ultralytics--ultralytics.json",
+    "markdown": "ultralytics--ultralytics.md"
+  },
+  {
+    "pack_id": "mp-lucidrains--vit-pytorch-6408f88703fd",
+    "repo_full_name": "lucidrains/vit-pytorch",
+    "content_sha256": "6408f88703fd7bba31a79eac4f3f3590d2233b6d783586e3594e0bf6aa4c31e2",
+    "json": "lucidrains--vit-pytorch.json",
+    "markdown": "lucidrains--vit-pytorch.md"
+  },
+  {
+    "pack_id": "mp-rasbt--reasoning-from-scratch-463d605ca1a4",
+    "repo_full_name": "rasbt/reasoning-from-scratch",
+    "content_sha256": "463d605ca1a4b407383a7557ad904105ab55d4c996f9cdc6e2c8fe97454156aa",
+    "json": "rasbt--reasoning-from-scratch.json",
+    "markdown": "rasbt--reasoning-from-scratch.md"
+  },
+  {
+    "pack_id": "mp-state-spaces--mamba-7d593d486e0a",
+    "repo_full_name": "state-spaces/mamba",
+    "content_sha256": "7d593d486e0a20d058d9cfeb366adedaeb15ba5bb68bf7adf1f1a9233f279dbb",
+    "json": "state-spaces--mamba.json",
+    "markdown": "state-spaces--mamba.md"
+  },
+  {
+    "pack_id": "mp-deepseek-ai--deepseek-r1-c77fc9f66d61",
+    "repo_full_name": "deepseek-ai/DeepSeek-R1",
+    "content_sha256": "c77fc9f66d613c4b3ca854bcc727e36a845a4e859918ada879e9d8dbe36ac16d",
+    "json": "deepseek-ai--deepseek-r1.json",
+    "markdown": "deepseek-ai--deepseek-r1.md"
+  },
+  {
+    "pack_id": "mp-karpathy--nanogpt-24df3de20e26",
+    "repo_full_name": "karpathy/nanoGPT",
+    "content_sha256": "24df3de20e263e39670c22a66a3eefd98fea46ee805598771f929919e4a63edd",
+    "json": "karpathy--nanogpt.json",
+    "markdown": "karpathy--nanogpt.md"
+  },
+  {
+    "pack_id": "mp-facebookresearch--segment-anything-8f956e545042",
+    "repo_full_name": "facebookresearch/segment-anything",
+    "content_sha256": "8f956e54504280db7f7ada0f8a5a0645f802e7a41ac259771d3b7adbb7c0e864",
+    "json": "facebookresearch--segment-anything.json",
+    "markdown": "facebookresearch--segment-anything.md"
+  },
+  {
+    "pack_id": "mp-princeton-nlp--tree-of-thought-llm-067919913db8",
+    "repo_full_name": "princeton-nlp/tree-of-thought-llm",
+    "content_sha256": "067919913db8cee8a714ab006eee384ce0dc88744d45b05e88c69403b1146bd7",
+    "json": "princeton-nlp--tree-of-thought-llm.json",
+    "markdown": "princeton-nlp--tree-of-thought-llm.md"
+  }
+]

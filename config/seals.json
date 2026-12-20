@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "owner": "LevelUpWorldHub",
+  "default_mode": "inform_only",
+  "spend": {
+    "sealed": true,
+    "daily_usd": 0,
+    "allowed_paid_apis": []
+  },
+  "external_posts": {
+    "sealed": true,
+    "allowed_targets": ["github:LevelUpWorldHub"],
+    "allowed_actions": ["github_publish"],
+    "note": "The only pre-approved write is publishing a repository under LevelUpWorldHub."
+  },
+  "upstream_force_push": {
+    "forbidden": true,
+    "allowed_push_owner": "LevelUpWorldHub",
+    "allow_force_push_anywhere": false
+  }
+}

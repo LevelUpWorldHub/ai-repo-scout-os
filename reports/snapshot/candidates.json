@@ -1,0 +1,819 @@
+[
+  {
+    "full_name": "scikit-learn/scikit-learn",
+    "source_url": "https://github.com/scikit-learn/scikit-learn",
+    "description": "scikit-learn: machine learning in Python",
+    "stars": 68634,
+    "forks": 27819,
+    "pushed_at": "2026-12-20T09:09:05Z",
+    "last_commit_date": "2026-12-20T09:09:05Z",
+    "last_commit_sha": "3426b1c6a974eff135d8a36291f96203fad0a4db",
+    "license_spdx": "BSD-3-Clause",
+    "topics": [
+      "data-analysis",
+      "data-science",
+      "machine-learning",
+      "python",
+      "statistics"
+    ],
+    "language": "Python",
+    "archived": false,
+    "commits_30d": 122,
+    "commits_90d": 286,
+    "source_platform": "github",
+    "discovery_channels": [],
+    "cluster_hints": [
+      "ai_ml_fundamentals"
+    ],
+    "evidence_links": [
+      "https://github.com/scikit-learn/scikit-learn",
+      "https://api.github.com/repos/scikit-learn/scikit-learn"
+    ]
+  },
+  {
+    "full_name": "jax-ml/jax",
+    "source_url": "https://github.com/jax-ml/jax",
+    "description": "Composable transformations of Python+NumPy programs: differentiate, vectorize, JIT to GPU/TPU, and more",
+    "stars": 36812,
+    "forks": 4013,
+    "pushed_at": "2026-12-20T09:26:37Z",
+    "last_commit_date": "2026-12-20T08:05:15Z",
+    "last_commit_sha": "7f1f22d57bb7423f282fad741346a0c2ea528943",
+    "license_spdx": "Apache-2.0",
+    "topics": [
+      "jax"
+    ],
+    "language": "Python",
+    "archived": false,
+    "commits_30d": 645,
+    "commits_90d": 2261,
+    "source_platform": "github",
+    "discovery_channels": [],
+    "cluster_hints": [
+      "ai_ml_fundamentals"
+    ],
+    "evidence_links": [
+      "https://github.com/jax-ml/jax",
+      "https://api.github.com/repos/jax-ml/jax"
+    ]
+  },
+  {
+    "full_name": "microsoft/ML-For-Beginners",
+    "source_url": "https://github.com/microsoft/ML-For-Beginners",
+    "description": "12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all",
+    "stars": 92930,
+    "forks": 23117,
+    "pushed_at": "2026-12-20T06:19:01Z",
+    "last_commit_date": "2026-12-18T20:45:43Z",
+    "last_commit_sha": "8bc5d13acf7062099b8fdc9330bbe41253fdf132",
+    "license_spdx": "MIT",
+    "topics": [
+      "data-science",
+      "education",
+      "machine-learning",
+      "machine-learning-algorithms",
+      "machinelearning",
+      "machinelearning-python",
+      "microsoft-for-beginners",
+      "ml",
+      "python",
+      "r",
+      "scikit-learn",
+      "scikit-learn-python"
+    ],
+    "language": "Jupyter Notebook",
+    "archived": false,
+    "commits_30d": 66,
+    "commits_90d": 122,
+    "source_platform": "github",
+    "discovery_channels": [],
+    "cluster_hints": [
+      "ai_ml_fundamentals"
+    ],
+    "evidence_links": [
+      "https://github.com/microsoft/ML-For-Beginners",
+      "https://api.github.com/repos/microsoft/ML-For-Beginners"
+    ]
+  },
+  {
+    "full_name": "tensorflow/tensorflow",
+    "source_url": "https://github.com/tensorflow/tensorflow",
+    "description": "An Open Source Machine Learning Framework for Everyone",
+    "stars": 200278,
+    "forks": 76828,
+    "pushed_at": "2026-12-20T21:41:49Z",
+    "last_commit_date": "2026-12-20T21:41:25Z",
+    "last_commit_sha": "ff1875899d8c648068b9cf1439d14ec9efca609f",
+    "license_spdx": "Apache-2.0",
+    "topics": [
+      "deep-learning",
+      "deep-neural-networks",
+      "distributed",
+      "machine-learning",
+      "ml",
+      "neural-network",
+      "python",
+      "tensorflow"
+    ],
+    "language": "C++",
+    "archived": false,
+    "commits_30d": 1635,
+    "commits_90d": 6266,
+    "source_platform": "github",
+    "discovery_channels": [],
+    "cluster_hints": [
+      "deep_learning_architectures"
+    ],
+    "evidence_links": [
+      "https://github.com/tensorflow/tensorflow",
+      "https://api.github.com/repos/tensorflow/tensorflow"
+    ]
+  },
+  {
+    "full_name": "keras-team/keras",
+    "source_url": "https://github.com/keras-team/keras",
+    "description": "Deep Learning for humans",
+    "stars": 64500,
+    "forks": 19807,
+    "pushed_at": "2026-12-19T02:52:24Z",
+    "last_commit_date": "2026-12-19T02:52:23Z",
+    "last_commit_sha": "de7508ed6fe112450cf9139088ee1c0795976ffc",
+    "license_spdx": "Apache-2.0",
+    "topics": [
+      "data-science",
+      "deep-learning",
+      "jax",
+      "machine-learning",
+      "neural-networks",
+      "python",
+      "pytorch",
+      "tensorflow"
+    ],
+    "language": "Python",
+    "archived": false,
+    "commits_30d": 98,
+    "commits_90d": 454,
+    "source_platform": "github",
+    "discovery_channels": [],
+    "cluster_hints": [
+      "deep_learning_architectures"
+    ],
+    "evidence_links": [
+      "https://github.com/keras-team/keras",
+      "https://api.github.com/repos/keras-team/keras"
+    ]
+  },
+  {
+    "full_name": "state-spaces/mamba",
+    "source_url": "https://github.com/state-spaces/mamba",
+    "description": "Mamba SSM architecture",
+    "stars": 19058,
+    "forks": 1856,
+    "pushed_at": "2026-11-08T16:52:49Z",
+    "last_commit_date": "2026-07-22T19:41:12Z",
+    "last_commit_sha": "e9594ce1c732d97440f0332fdc43170a2294dbfa",
+    "license_spdx": "Apache-2.0",
+    "topics": [],
+    "language": "Python",
+    "archived": false,
+    "commits_30d": 0,
+    "commits_90d": 0,
+    "source_platform": "github",
+    "discovery_channels": [],
+    "cluster_hints": [
+      "deep_learning_architectures"
+    ],
+    "evidence_links": [
+      "https://github.com/state-spaces/mamba",
+      "https://api.github.com/repos/state-spaces/mamba"
+    ]
+  },
+  {
+    "full_name": "karpathy/nanoGPT",
+    "source_url": "https://github.com/karpathy/nanoGPT",
+    "description": "The simplest, fastest repository for training/finetuning medium-sized GPTs.",
+    "stars": 65758,
+    "forks": 11284,
+    "pushed_at": "2025-11-12T19:52:34Z",
+    "last_commit_date": "2025-11-12T19:52:34Z",
+    "last_commit_sha": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291",
+    "license_spdx": "MIT",
+    "topics": [],
+    "language": "Python",
+    "archived": false,
+    "commits_30d": 0,
+    "commits_90d": 0,
+    "source_platform": "github",
+    "discovery_channels": [],
+    "cluster_hints": [
+      "llms_nlp"
+    ],
+    "evidence_links": [
+      "https://github.com/karpathy/nanoGPT",
+      "https://api.github.com/repos/karpathy/nanoGPT"
+    ]
+  },
+  {
+    "full_name": "deepseek-ai/DeepSeek-R1",
+    "source_url": "https://github.com/deepseek-ai/DeepSeek-R1",
+    "description": "",
+    "stars": 92101,
+    "forks": 11654,
+    "pushed_at": "2025-06-27T08:35:54Z",
+    "last_commit_date": "2025-04-09T05:36:23Z",
+    "last_commit_sha": "0cf78561f1d51c84a21b2190626b21116d5c68bb",
+    "license_spdx": "MIT",
+    "topics": [],
+    "language": null,
+    "archived": false,
+    "commits_30d": 0,
+    "commits_90d": 0,
+    "source_platform": "github",
+    "discovery_channels": [],
+    "cluster_hints": [
+      "reasoning_deep_thought"
+    ],
+    "evidence_links": [
+      "https://github.com/deepseek-ai/DeepSeek-R1",
+      "https://api.github.com/repos/deepseek-ai/DeepSeek-R1"
+    ]
+  },
+  {
+    "full_name": "rasbt/reasoning-from-scratch",
+    "source_url": "https://github.com/rasbt/reasoning-from-scratch",
+    "description": "Implement a reasoning LLM in PyTorch from scratch, step by step",
+    "stars": 6253,
+    "forks": 1048,
+    "pushed_at": "2026-12-03T02:22:03Z",
+    "last_commit_date": "2026-12-03T02:22:00Z",
+    "last_commit_sha": "4a43236459670b92989a5771a9ca31c506ab0c9c",
+    "license_spdx": "Apache-2.0",
+    "topics": [
+      "ai",
+      "artificial-intelligence",
+      "chain-of-thought",
+      "deep-learning",
+      "distillation",
+      "grpo",
+      "inference-time-scaling",
+      "large-language-models",
+      "llm",
+      "llms",
+      "machine-learning",
+      "math-reasoning",
+      "python",
+      "pytorch",
+      "reasoning",
+      "reasoning-models",
+      "reinforcement-learning",
+      "rlhf",
+      "test-time-compute"
+    ],
+    "language": "Jupyter Notebook",
+    "archived": false,
+    "commits_30d": 4,
+    "commits_90d": 12,
+    "source_platform": "github",
+    "discovery_channels": [],
+    "cluster_hints": [
+      "reasoning_deep_thought"
+    ],
+    "evidence_links": [
+      "https://github.com/rasbt/reasoning-from-scratch",
+      "https://api.github.com/repos/rasbt/reasoning-from-scratch"
+    ]
+  },
+  {
+    "full_name": "princeton-nlp/tree-of-thought-llm",
+    "source_url": "https://github.com/princeton-nlp/tree-of-thought-llm",
+    "description": "[NeurIPS 2023] Tree of Thoughts: Deliberate Problem Solving with Large Language Models",
+    "stars": 6095,
+    "forks": 624,
+    "pushed_at": "2025-01-16T20:02:00Z",
+    "last_commit_date": "2025-01-16T20:02:00Z",
+    "last_commit_sha": "8050e67d0e3a0fddc424d7fa5801538722a4c4cc",
+    "license_spdx": "MIT",
+    "topics": [
+      "large-language-models",
+      "llm",
+      "prompting",
+      "tree-of-thoughts",
+      "tree-search"
+    ],
+    "language": "Python",
+    "archived": false,
+    "commits_30d": 0,
+    "commits_90d": 0,
+    "source_platform": "github",
+    "discovery_channels": [],
+    "cluster_hints": [
+      "reasoning_deep_thought"
+    ],
+    "evidence_links": [
+      "https://github.com/princeton-nlp/tree-of-thought-llm",
+      "https://api.github.com/repos/princeton-nlp/tree-of-thought-llm"
+    ]
+  },
+  {
+    "full_name": "ysymyth/ReAct",
+    "source_url": "https://github.com/ysymyth/ReAct",
+    "description": "[ICLR 2023] ReAct: Synergizing Reasoning and Acting in Language Models",
+    "stars": 4324,
+    "forks": 408,
+    "pushed_at": "2024-02-06T02:34:32Z",
+    "last_commit_date": "2023-07-14T16:12:42Z",
+    "last_commit_sha": "6bdb3a1fd38b8188fc7ba4102969fe483df8fdc9",
+    "license_spdx": "MIT",
+    "topics": [
+      "decision-making",
+      "large-language-models",
+      "llm",
+      "prompting",
+      "reasoning"
+    ],
+    "language": "Jupyter Notebook",
+    "archived": false,
+    "commits_30d": 0,
+    "commits_90d": 0,
+    "source_platform": "github",
+    "discovery_channels": [],
+    "cluster_hints": [
+      "reasoning_deep_thought"
+    ],
+    "evidence_links": [
+      "https://github.com/ysymyth/ReAct",
+      "https://api.github.com/repos/ysymyth/ReAct"
+    ]
+  },
+  {
+    "full_name": "huggingface/transformers",
+    "source_url": "https://github.com/huggingface/transformers",
+    "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
+    "stars": 170061,
+    "forks": 35548,
+    "pushed_at": "2026-12-20T17:26:59Z",
+    "last_commit_date": "2026-12-20T17:26:57Z",
+    "last_commit_sha": "810061e9e7a4f93ba6278e33b05e996a84d1a4e8",
+    "license_spdx": "Apache-2.0",
+    "topics": [
+      "audio",
+      "deep-learning",
+      "deepseek",
+      "gemma",
+      "glm",
+      "hacktoberfest",
+      "llm",
+      "machine-learning",
+      "model-hub",
+      "natural-language-processing",
+      "nlp",
+      "pretrained-models",
+      "python",
+      "pytorch",
+      "pytorch-transformers",
+      "qwen",
+      "speech-recognition",
+      "transformer",
+      "vlm"
+    ],
+    "language": "Python",
+    "archived": false,
+    "commits_30d": 520,
+    "commits_90d": 1427,
+    "source_platform": "github",
+    "discovery_channels": [],
+    "cluster_hints": [
+      "llms_nlp"
+    ],
+    "evidence_links": [
+      "https://github.com/huggingface/transformers",
+      "https://api.github.com/repos/huggingface/transformers"
+    ]
+  },
+  {
+    "full_name": "ggml-org/llama.cpp",
+    "source_url": "https://github.com/ggml-org/llama.cpp",
+    "description": "LLM inference in C/C++",
+    "stars": 139997,
+    "forks": 27508,
+    "pushed_at": "2026-12-20T21:58:48Z",
+    "last_commit_date": "2026-12-20T21:53:37Z",
+    "last_commit_sha": "6a72ead8115d17ffe8d37bd32d49cd1135548f96",
+    "license_spdx": "MIT",
+    "topics": [
+      "ggml"
+    ],
+    "language": "C++",
+    "archived": false,
+    "commits_30d": 959,
+    "commits_90d": 2464,
+    "source_platform": "github",
+    "discovery_channels": [],
+    "cluster_hints": [
+      "llms_nlp"
+    ],
+    "evidence_links": [
+      "https://github.com/ggml-org/llama.cpp",
+      "https://api.github.com/repos/ggml-org/llama.cpp"
+    ]
+  },
+  {
+    "full_name": "vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm",
+    "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+    "stars": 99205,
+    "forks": 26513,
+    "pushed_at": "2026-12-20T21:06:45Z",
+    "last_commit_date": "2026-12-20T21:06:44Z",
+    "last_commit_sha": "dd32042a1eaee37a59056c49033ba84fb7de9552",
+    "license_spdx": "Apache-2.0",
+    "topics": [
+      "amd",
+      "blackwell",
+      "cuda",
+      "deepseek",
+      "deepseek-v3",
+      "gpt",
+      "gpt-oss",
+      "inference",
+      "kimi",
+      "llama",
+      "llm",
+      "llm-serving",
+      "model-serving",
+      "moe",
+      "openai",
+      "pytorch",
+      "qwen",
+      "qwen3",
+      "tpu",
+      "transformer"
+    ],
+    "language": "Python",
+    "archived": false,
+    "commits_30d": 2114,
+    "commits_90d": 6379,
+    "source_platform": "github",
+    "discovery_channels": [],
+    "cluster_hints": [
+      "llms_nlp"
+    ],
+    "evidence_links": [
+      "https://github.com/vllm-project/vllm",
+      "https://api.github.com/repos/vllm-project/vllm"
+    ]
+  },
+  {
+    "full_name": "opencv/opencv",
+    "source_url": "https://github.com/opencv/opencv",
+    "description": "Open Source Computer Vision Library",
+    "stars": 92116,
+    "forks": 57183,
+    "pushed_at": "2026-12-20T14:20:35Z",
+    "last_commit_date": "2026-12-20T14:20:35Z",
+    "last_commit_sha": "d3c691a2abe128d05a0f772501002c83ae0fffec",
+    "license_spdx": "Apache-2.0",
+    "topics": [
+      "c-plus-plus",
+      "computer-vision",
+      "deep-learning",
+      "image-processing",
+      "opencv"
+    ],
+    "language": "C++",
+    "archived": false,
+    "commits_30d": 457,
+    "commits_90d": 1154,
+    "source_platform": "github",
+    "discovery_channels": [],
+    "cluster_hints": [
+      "computer_vision"
+    ],
+    "evidence_links": [
+      "https://github.com/opencv/opencv",
+      "https://api.github.com/repos/opencv/opencv"
+    ]
+  },
+  {
+    "full_name": "facebookresearch/segment-anything",
+    "source_url": "https://github.com/facebookresearch/segment-anything",
+    "description": "The repository provides code for running inference with the SegmentAnything Model (SAM), links for downloading the trained model checkpoints, and example notebooks that show how to use the model.",
+    "stars": 55273,
+    "forks": 6422,
+    "pushed_at": "2024-09-18T17:46:55Z",
+    "last_commit_date": "2024-09-18T17:46:55Z",
+    "last_commit_sha": "dca509fe793f601edb92606367a655c15ac00fdf",
+    "license_spdx": "Apache-2.0",
+    "topics": [],
+    "language": "Jupyter Notebook",
+    "archived": false,
+    "commits_30d": 0,
+    "commits_90d": 0,
+    "source_platform": "github",
+    "discovery_channels": [],
+    "cluster_hints": [
+      "computer_vision"
+    ],
+    "evidence_links": [
+      "https://github.com/facebookresearch/segment-anything",
+      "https://api.github.com/repos/facebookresearch/segment-anything"
+    ]
+  },
+  {
+    "full_name": "lucidrains/vit-pytorch",
+    "source_url": "https://github.com/lucidrains/vit-pytorch",
+    "description": "Implementation of Vision Transformer, a simple way to achieve SOTA in vision classification with only a single transformer encoder, in Pytorch",
+    "stars": 25600,
+    "forks": 3486,
+    "pushed_at": "2026-12-19T23:51:31Z",
+    "last_commit_date": "2026-12-19T23:51:29Z",
+    "last_commit_sha": "8b81f69e583023cf13010dcd3c1c3833f09505ef",
+    "license_spdx": "MIT",
+    "topics": [
+      "artificial-intelligence",
+      "attention-mechanism",
+      "computer-vision",
+      "image-classification",
+      "transformers"
+    ],
+    "language": "Python",
+    "archived": false,
+    "commits_30d": 9,
+    "commits_90d": 15,
+    "source_platform": "github",
+    "discovery_channels": [],
+    "cluster_hints": [
+      "computer_vision"
+    ],
+    "evidence_links": [
+      "https://github.com/lucidrains/vit-pytorch",
+      "https://api.github.com/repos/lucidrains/vit-pytorch"
+    ]
+  },
+  {
+    "full_name": "ultralytics/ultralytics",
+    "source_url": "https://github.com/ultralytics/ultralytics",
+    "description": "Ultralytics YOLO27, YOLO26, YOLO11, YOLOv8 — object detection, instance segmentation, semantic segmentation, image classification, pose estimation, object tracking",
+    "stars": 64400,
+    "forks": 12114,
+    "pushed_at": "2026-12-20T22:13:09Z",
+    "last_commit_date": "2026-12-20T20:54:35Z",
+    "last_commit_sha": "e64ea9ee22460eca3a8b88a8b49f44da03004eac",
+    "license_spdx": "AGPL-3.0",
+    "topics": [
+      "computer-vision",
+      "deep-learning",
+      "image-classification",
+      "instance-segmentation",
+      "machine-learning",
+      "object-detection",
+      "object-tracking",
+      "pose-estimation",
+      "python",
+      "pytorch",
+      "rotated-object-detection",
+      "segment-anything",
+      "semantic-segmentation",
+      "tracking",
+      "ultralytics",
+      "yolo",
+      "yolo11",
+      "yolo26",
+      "yolo27",
+      "yolov8"
+    ],
+    "language": "Python",
+    "archived": false,
+    "commits_30d": 439,
+    "commits_90d": 1172,
+    "source_platform": "github",
+    "discovery_channels": [],
+    "cluster_hints": [],
+    "evidence_links": [
+      "https://github.com/ultralytics/ultralytics",
+      "https://api.github.com/repos/ultralytics/ultralytics"
+    ]
+  },
+  {
+    "full_name": "browser-use/browser-use",
+    "source_url": "https://github.com/browser-use/browser-use",
+    "description": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.",
+    "stars": 123988,
+    "forks": 13921,
+    "pushed_at": "2026-12-16T19:51:26Z",
+    "last_commit_date": "2026-12-16T19:51:23Z",
+    "last_commit_sha": "68dd14f0b5203a086dac0f50acee6b3322e4bd7f",
+    "license_spdx": "MIT",
+    "topics": [
+      "ai-agents",
+      "ai-tools",
+      "browser-agent",
+      "browser-automation",
+      "browser-infrastructure",
+      "browser-use",
+      "cdp",
+      "cloud-browser",
+      "computer-use",
+      "headless-browser",
+      "llm",
+      "mcp",
+      "playwright",
+      "python",
+      "remote-browser",
+      "stealth-browser",
+      "web-automation",
+      "web-scraping"
+    ],
+    "language": "Python",
+    "archived": false,
+    "commits_30d": 95,
+    "commits_90d": 875,
+    "source_platform": "github",
+    "discovery_channels": [],
+    "cluster_hints": [
+      "ai_agents_automation"
+    ],
+    "evidence_links": [
+      "https://github.com/browser-use/browser-use",
+      "https://api.github.com/repos/browser-use/browser-use"
+    ]
+  },
+  {
+    "full_name": "crewAIInc/crewAI",
+    "source_url": "https://github.com/crewAIInc/crewAI",
+    "description": "Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.",
+    "stars": 62084,
+    "forks": 9588,
+    "pushed_at": "2026-12-20T21:21:57Z",
+    "last_commit_date": "2026-12-20T21:15:44Z",
+    "last_commit_sha": "6687883b81f76b42842bee618aa00f6f3dbe801e",
+    "license_spdx": "MIT",
+    "topics": [
+      "agents",
+      "ai",
+      "ai-agents",
+      "aiagentframework",
+      "llms"
+    ],
+    "language": "Python",
+    "archived": false,
+    "commits_30d": 184,
+    "commits_90d": 538,
+    "source_platform": "github",
+    "discovery_channels": [],
+    "cluster_hints": [
+      "ai_agents_automation"
+    ],
+    "evidence_links": [
+      "https://github.com/crewAIInc/crewAI",
+      "https://api.github.com/repos/crewAIInc/crewAI"
+    ]
+  },
+  {
+    "full_name": "langchain-ai/langgraph",
+    "source_url": "https://github.com/langchain-ai/langgraph",
+    "description": "Build resilient agents.",
+    "stars": 46560,
+    "forks": 8120,
+    "pushed_at": "2026-12-20T00:27:00Z",
+    "last_commit_date": "2026-12-19T17:30:13Z",
+    "last_commit_sha": "88bcebd3ffcc98d1ddc0ec80ce65283b8f43e99e",
+    "license_spdx": "MIT",
+    "topics": [
+      "agents",
+      "ai",
+      "ai-agents",
+      "chatgpt",
+      "deepagents",
+      "enterprise",
+      "framework",
+      "gemini",
+      "generative-ai",
+      "langchain",
+      "langgraph",
+      "llm",
+      "multiagent",
+      "open-source",
+      "openai",
+      "pydantic",
+      "python",
+      "rag"
+    ],
+    "language": "Python",
+    "archived": false,
+    "commits_30d": 108,
+    "commits_90d": 346,
+    "source_platform": "github",
+    "discovery_channels": [],
+    "cluster_hints": [
+      "ai_agents_automation"
+    ],
+    "evidence_links": [
+      "https://github.com/langchain-ai/langgraph",
+      "https://api.github.com/repos/langchain-ai/langgraph"
+    ]
+  },
+  {
+    "full_name": "huggingface/smolagents",
+    "source_url": "https://github.com/huggingface/smolagents",
+    "description": "🤗 smolagents: a barebones library for agents that think in code.",
+    "stars": 30914,
+    "forks": 3382,
+    "pushed_at": "2026-12-20T07:40:37Z",
+    "last_commit_date": "2026-12-20T07:40:37Z",
+    "last_commit_sha": "50b4bec3b1aaf3bb01a2f524ee5a2d98b85e803b",
+    "license_spdx": "Apache-2.0",
+    "topics": [],
+    "language": "Python",
+    "archived": false,
+    "commits_30d": 25,
+    "commits_90d": 47,
+    "source_platform": "github",
+    "discovery_channels": [],
+    "cluster_hints": [
+      "ai_agents_automation"
+    ],
+    "evidence_links": [
+      "https://github.com/huggingface/smolagents",
+      "https://api.github.com/repos/huggingface/smolagents"
+    ]
+  },
+  {
+    "full_name": "microsoft/autogen",
+    "source_url": "https://github.com/microsoft/autogen",
+    "description": "A programming framework for agentic AI",
+    "stars": 62008,
+    "forks": 9471,
+    "pushed_at": "2026-11-12T10:19:36Z",
+    "last_commit_date": "2026-11-12T10:19:33Z",
+    "last_commit_sha": "8390985108cb1e3881f5f7297765758d8ad2540c",
+    "license_spdx": "CC-BY-4.0",
+    "topics": [
+      "agentic",
+      "agentic-agi",
+      "agents",
+      "ai",
+      "autogen",
+      "autogen-ecosystem",
+      "chatgpt",
+      "framework",
+      "llm-agent",
+      "llm-framework"
+    ],
+    "language": "Python",
+    "archived": true,
+    "commits_30d": 0,
+    "commits_90d": 3,
+    "source_platform": "github",
+    "discovery_channels": [],
+    "cluster_hints": [],
+    "evidence_links": [
+      "https://github.com/microsoft/autogen",
+      "https://api.github.com/repos/microsoft/autogen"
+    ]
+  },
+  {
+    "full_name": "Significant-Gravitas/AutoGPT",
+    "source_url": "https://github.com/Significant-Gravitas/AutoGPT",
+    "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+    "stars": 188650,
+    "forks": 45768,
+    "pushed_at": "2026-12-20T21:43:12Z",
+    "last_commit_date": "2026-12-18T23:12:48Z",
+    "last_commit_sha": "4fe1e32e4814e7f5f0984c1188d273627c16398c",
+    "license_spdx": "NOASSERTION",
+    "topics": [
+      "agentic-ai",
+      "agentic-workflow",
+      "agents",
+      "ai",
+      "ai-agent-builder",
+      "ai-agents",
+      "artificial-intelligence",
+      "automation",
+      "autonomous-agents",
+      "claude",
+      "gpt",
+      "llm",
+      "mcp",
+      "mcp-client",
+      "n8n-alternative",
+      "no-code",
+      "openai",
+      "python",
+      "self-hosted",
+      "workflow-automation"
+    ],
+    "language": "Python",
+    "archived": false,
+    "commits_30d": 619,
+    "commits_90d": 2099,
+    "source_platform": "github",
+    "discovery_channels": [],
+    "cluster_hints": [],
+    "evidence_links": [
+      "https://github.com/Significant-Gravitas/AutoGPT",
+      "https://api.github.com/repos/Significant-Gravitas/AutoGPT"
+    ]
+  }
+]
